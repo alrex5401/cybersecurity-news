@@ -21,7 +21,7 @@ select,input{background:#12241c;color:#e8f0ec;border:1px solid #24473a;border-ra
 .filters select,.filters input[type=search]{flex:1 1 140px}
 label{font-size:14px;color:#cfe0d6;display:flex;align-items:center;gap:6px}
 h2.month{margin:28px 0 10px;font-size:20px}
-.tl{border-left:2px solid #1f4d3a;margin-left:56px;padding-left:14px}
+.tl{border-left:2px solid #1f4d3a;margin-left:56px;padding-left:14px;width:calc(100% - 56px)}
 .item{position:relative;background:#12241c;border-radius:14px;padding:14px;margin:0 0 12px;width:100%;overflow-wrap:anywhere}
 .date{position:absolute;left:-70px;top:14px;width:48px;text-align:right;color:#7fd6a8;font-weight:700}
 .item::before{content:"";position:absolute;left:-21px;top:18px;width:10px;height:10px;border-radius:50%;background:#2ecc71}
@@ -102,13 +102,13 @@ function render(){
  let html="",cur="";
  rows.forEach(x=>{
   const m=+x.date.slice(5,7);
-  if(m!==cur){cur=m;html+=`<h2 class="month" id="m${m}">${m} 月</h2><div class="tl">`}
+  if(m!==cur){if(cur!=="")html+="</div>";cur=m;html+=`<h2 class="month" id="m${m}">${m} 月</h2><div class="tl">`}
   html+=`<div class="item"><div class="date">${x.date.slice(5).replace("-","/")}</div>
    <span class="org">${esc(x.org)}</span> <span class="tag st-${x.status}">${ST[x.status]?ST[x.status][0]:esc(x.status)}</span>
    <p class="sum">${esc(x.summary)}</p>
    <span class="tag">${esc(x.industry)}</span>${(x.stock_code||"").trim()?`<span class="tag mops">重訊 ${esc(x.stock_code)}</span>`:""}${x.vendor?`<span class="tag">經 ${esc(x.vendor)}</span>`:""}
    ${(x.followups||[]).length?`<div class="follow">${x.followups.map(f=>esc(f.date||"")+" "+esc(f.text||f)).join("<br>")}</div>`:""}
    <div>${(x.sources||[]).map(s=>`<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join("")}</div></div>`});
- $("list").innerHTML=html+"</div>";
+ $("list").innerHTML=html+(cur!==""?"</div>":"");
 }
 </script></body></html>
