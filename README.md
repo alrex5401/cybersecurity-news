@@ -1,6 +1,6 @@
 # 2026 台灣資安事件時間軸
 
-公開揭露的台灣資安事件時間軸，免登入瀏覽：https://alrex5401.github.io/tw-incidents-2026/
+公開揭露的台灣資安事件時間軸，免登入瀏覽：https://alrex5401.github.io/cybersecurity-news/
 
 - 資料來源：MOPS 重大訊息、企業與政府公告、iThome 等媒體（僅公開來源，不含暗網監控）
 - 日期為首次公開揭露日；同一平台波及多品牌時各品牌分別計算
