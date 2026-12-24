@@ -1,34 +1,38 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2026 台灣資安事件時間軸</title>
 <meta name="description" content="公開揭露的台灣資安事件時間軸，每小時自動查證更新">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0b1512;color:#e8f0ec;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
-.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
-h1{font-size:28px;margin:8px 0}.sub{color:#9db8ab;line-height:1.6}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
-.card{background:#12241c;border-radius:16px;padding:16px}.card .n{font-size:34px;font-weight:800}.card .l{color:#9db8ab;font-size:14px}
-@media(min-width:640px){.cards{grid-template-columns:repeat(4,1fr)}}
-.chart{display:flex;align-items:flex-end;gap:6px;height:180px;margin:12px 0 4px}
-.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
-.seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:12px}.months span{flex:1;text-align:center}
+*{box-sizing:border-box}
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{margin:0;background:#0b1512;color:#e8f0ec;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.wrap{width:100%;max-width:960px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(24px,6vw,34px);margin:8px 0;overflow-wrap:anywhere}.sub{color:#9db8ab;line-height:1.6;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0;width:100%}
+.card{background:#12241c;border-radius:16px;padding:16px;min-width:0}.card .n{font-size:clamp(26px,7vw,36px);font-weight:800;overflow-wrap:anywhere}.card .l{color:#9db8ab;font-size:14px}
+@media(min-width:768px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:28px 24px 60px}}
+.chart{display:flex;align-items:flex-end;gap:6px;height:180px;margin:12px 0 4px;width:100%}
+.bar{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
+.seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:12px;width:100%}.months span{flex:1 1 0;min-width:0;text-align:center}
 .legend{color:#cfe0d6;font-size:13px;margin:8px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-select,input{background:#12241c;color:#e8f0ec;border:1px solid #24473a;border-radius:10px;padding:9px 10px;font-size:15px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;width:100%}
+select,input{background:#12241c;color:#e8f0ec;border:1px solid #24473a;border-radius:10px;padding:9px 10px;font-size:15px;max-width:100%;min-width:0}
+.filters select,.filters input[type=search]{flex:1 1 140px}
 label{font-size:14px;color:#cfe0d6;display:flex;align-items:center;gap:6px}
 h2.month{margin:28px 0 10px;font-size:20px}
-.tl{border-left:2px solid #1f4d3a;margin-left:64px;padding-left:18px}
-.item{position:relative;background:#12241c;border-radius:14px;padding:14px;margin:0 0 12px}
-.date{position:absolute;left:-82px;top:14px;width:56px;text-align:right;color:#7fd6a8;font-weight:700}
-.item::before{content:"";position:absolute;left:-25px;top:18px;width:10px;height:10px;border-radius:50%;background:#2ecc71}
-.org{font-size:18px;font-weight:700}.sum{line-height:1.65;color:#d7e6dd;margin:8px 0}
-.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;margin:2px 4px 2px 0;background:#1c3a2d;color:#bfe6d2}
+.tl{border-left:2px solid #1f4d3a;margin-left:56px;padding-left:14px}
+.item{position:relative;background:#12241c;border-radius:14px;padding:14px;margin:0 0 12px;width:100%;overflow-wrap:anywhere}
+.date{position:absolute;left:-70px;top:14px;width:48px;text-align:right;color:#7fd6a8;font-weight:700}
+.item::before{content:"";position:absolute;left:-21px;top:18px;width:10px;height:10px;border-radius:50%;background:#2ecc71}
+.org{font-size:18px;font-weight:700;overflow-wrap:anywhere}.sum{line-height:1.65;color:#d7e6dd;margin:8px 0}
+.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;margin:2px 4px 2px 0;background:#1c3a2d;color:#bfe6d2;max-width:100%;overflow-wrap:anywhere}
 .st-confirmed{background:#5a2326;color:#ffb3b3}.st-investigating{background:#5a4a1c;color:#ffe08a}
 .st-no_leak{background:#174d33;color:#8ff0bb}.st-claimed{background:#3a2c5a;color:#cdb8ff}
 .mops{background:#6b5a12;color:#ffe98a}.follow{background:#0e1d16;border-radius:10px;padding:10px;margin:8px 0;font-size:14px;line-height:1.6}
-a.src{color:#7fd6a8;margin-right:12px;font-size:14px}
-footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px}
+a.src{color:#7fd6a8;margin-right:12px;font-size:14px;overflow-wrap:anywhere}
+footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px;overflow-wrap:anywhere}
+@media(max-width:480px){.tl{margin-left:48px;padding-left:12px}.date{left:-60px;width:42px;font-size:14px}.item::before{left:-19px}.card{padding:12px}}
 </style></head><body><div class="wrap">
 <h1>2026 台灣資安事件時間軸</h1>
 <p class="sub" id="range">載入中…</p>
