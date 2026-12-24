@@ -58,7 +58,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 fetch("data.json").then(r=>r.json()).then(d=>{
  ALL=d.incidents.slice().sort((a,b)=>a.date<b.date?-1:1);
  const dates=ALL.map(x=>x.date);
- $("range").textContent=`公開揭露的台灣資安事件，依首次揭露日排列。目前收錄 ${dates[0]} 至 ${dates[dates.length-1]}，每日自動查證更新。資料更新：${(d.dataUpdatedAt||"").slice(0,16).replace("T"," ")} UTC`;
+ const upd=d.dataUpdatedAt?new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(d.dataUpdatedAt)):"";
+ $("range").textContent=`公開揭露的台灣資安事件，依首次揭露日排列。目前收錄 ${dates[0]} 至 ${dates[dates.length-1]}，每日自動查證更新。資料更新：${upd}（台灣時間）`;
  const mops=ALL.filter(x=>(x.stock_code||"").trim()).length;
  const conf=ALL.filter(x=>x.status==="confirmed").length;
  const max=ALL.reduce((m,x)=>(x.impact_people||0)>(m.impact_people||0)?x:m,ALL[0]);
