@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026 台灣資安事件時間軸</title>
-<meta name="description" content="公開揭露的台灣資安事件時間軸，每日自動查證更新">
+<meta name="description" content="公開揭露的台灣資安事件時間軸，每小時自動查證更新">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b1512;color:#e8f0ec;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
 .wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
@@ -48,7 +48,7 @@ footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px}
 <p class="sub" id="count"></p>
 <div id="list"></div>
 <footer><h3>怎麼讀這張圖</h3>
-<p>日期為首次公開揭露日（重訊發言日、官方公告日或媒體首報日），實際遭駭時間常更早。同一平台波及多品牌時各品牌分別計算，筆數不等於獨立攻擊次數。資料來源為 MOPS 重大訊息、企業與政府公告、iThome 等媒體，僅公開來源、不含暗網監控，由 AI 查證整理、可能有誤，請以來源連結原文為準。每日自動更新。</p></footer>
+<p>日期為首次公開揭露日（重訊發言日、官方公告日或媒體首報日），實際遭駭時間常更早。同一平台波及多品牌時各品牌分別計算，筆數不等於獨立攻擊次數。資料來源為 MOPS 重大訊息、企業與政府公告、iThome 等媒體，僅公開來源、不含暗網監控，由 AI 查證整理、可能有誤，請以來源連結原文為準。每小時自動更新。</p></footer>
 </div>
 <script>
 const ST={confirmed:["已確認","#e05252"],investigating:["調查中","#e0a832"],no_leak:["未發現外洩","#2ecc71"],claimed:["待證實","#9b7ede"]};
@@ -58,8 +58,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 fetch("data.json").then(r=>r.json()).then(d=>{
  ALL=d.incidents.slice().sort((a,b)=>a.date<b.date?-1:1);
  const dates=ALL.map(x=>x.date);
- const upd=d.dataUpdatedAt?new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(d.dataUpdatedAt)):"";
- $("range").textContent=`公開揭露的台灣資安事件，依首次揭露日排列。目前收錄 ${dates[0]} 至 ${dates[dates.length-1]}，每日自動查證更新。資料更新：${upd}（台灣時間）`;
+ const upd=(d.lastCheckedAt||d.dataUpdatedAt)?new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(d.lastCheckedAt||d.dataUpdatedAt)):"";
+ $("range").textContent=`公開揭露的台灣資安事件，依首次揭露日排列。目前收錄 ${dates[0]} 至 ${dates[dates.length-1]}，每小時自動查證更新。最後檢查：${upd}（台灣時間）`;
  const mops=ALL.filter(x=>(x.stock_code||"").trim()).length;
  const conf=ALL.filter(x=>x.status==="confirmed").length;
  const max=ALL.reduce((m,x)=>(x.impact_people||0)>(m.impact_people||0)?x:m,ALL[0]);
