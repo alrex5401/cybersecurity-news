@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 台灣資安事件時間軸</title>
+<meta name="description" content="公開揭露的台灣資安事件時間軸，每日自動查證更新">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1512;color:#e8f0ec;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:28px;margin:8px 0}.sub{color:#9db8ab;line-height:1.6}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.card{background:#12241c;border-radius:16px;padding:16px}.card .n{font-size:34px;font-weight:800}.card .l{color:#9db8ab;font-size:14px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(4,1fr)}}
+.chart{display:flex;align-items:flex-end;gap:6px;height:180px;margin:12px 0 4px}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
+.seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:12px}.months span{flex:1;text-align:center}
+.legend{color:#cfe0d6;font-size:13px;margin:8px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+select,input{background:#12241c;color:#e8f0ec;border:1px solid #24473a;border-radius:10px;padding:9px 10px;font-size:15px}
+label{font-size:14px;color:#cfe0d6;display:flex;align-items:center;gap:6px}
+h2.month{margin:28px 0 10px;font-size:20px}
+.tl{border-left:2px solid #1f4d3a;margin-left:64px;padding-left:18px}
+.item{position:relative;background:#12241c;border-radius:14px;padding:14px;margin:0 0 12px}
+.date{position:absolute;left:-82px;top:14px;width:56px;text-align:right;color:#7fd6a8;font-weight:700}
+.item::before{content:"";position:absolute;left:-25px;top:18px;width:10px;height:10px;border-radius:50%;background:#2ecc71}
+.org{font-size:18px;font-weight:700}.sum{line-height:1.65;color:#d7e6dd;margin:8px 0}
+.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;margin:2px 4px 2px 0;background:#1c3a2d;color:#bfe6d2}
+.st-confirmed{background:#5a2326;color:#ffb3b3}.st-investigating{background:#5a4a1c;color:#ffe08a}
+.st-no_leak{background:#174d33;color:#8ff0bb}.st-claimed{background:#3a2c5a;color:#cdb8ff}
+.mops{background:#6b5a12;color:#ffe98a}.follow{background:#0e1d16;border-radius:10px;padding:10px;margin:8px 0;font-size:14px;line-height:1.6}
+a.src{color:#7fd6a8;margin-right:12px;font-size:14px}
+footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px}
+</style></head><body><div class="wrap">
+<h1>2026 台灣資安事件時間軸</h1>
+<p class="sub" id="range">載入中…</p>
+<div class="cards" id="cards"></div>
+<h2>每月公開揭露事件數</h2>
+<div class="legend" id="legend"></div>
+<div class="chart" id="chart"></div><div class="months" id="months"></div>
+<p class="sub" id="halves"></p>
+<div class="filters">
+<select id="period"><option value="all">全年</option><option value="h1">上半年</option><option value="h2">下半年</option><option value="30">近30天</option><option value="7">近7天</option></select>
+<select id="status"><option value="">全部狀態</option></select>
+<select id="industry"><option value="">全部產業</option></select>
+<label><input type="checkbox" id="mopsOnly">只看重訊</label>
+<input id="kw" type="search" placeholder="關鍵字搜尋">
+<select id="sort"><option value="desc">最新在前</option><option value="asc">最早在前</option></select>
+</div>
+<p class="sub" id="count"></p>
+<div id="list"></div>
+<footer><h3>怎麼讀這張圖</h3>
+<p>日期為首次公開揭露日（重訊發言日、官方公告日或媒體首報日），實際遭駭時間常更早。同一平台波及多品牌時各品牌分別計算，筆數不等於獨立攻擊次數。資料來源為 MOPS 重大訊息、企業與政府公告、iThome 等媒體，僅公開來源、不含暗網監控，由 AI 查證整理、可能有誤，請以來源連結原文為準。每日自動更新。</p></footer>
+</div>
+<script>
+const ST={confirmed:["已確認","#e05252"],investigating:["調查中","#e0a832"],no_leak:["未發現外洩","#2ecc71"],claimed:["待證實","#9b7ede"]};
+let ALL=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch("data.json").then(r=>r.json()).then(d=>{
+ ALL=d.incidents.slice().sort((a,b)=>a.date<b.date?-1:1);
+ const dates=ALL.map(x=>x.date);
+ $("range").textContent=`公開揭露的台灣資安事件，依首次揭露日排列。目前收錄 ${dates[0]} 至 ${dates[dates.length-1]}，每日自動查證更新。資料更新：${(d.dataUpdatedAt||"").slice(0,16).replace("T"," ")} UTC`;
+ const mops=ALL.filter(x=>(x.stock_code||"").trim()).length;
+ const conf=ALL.filter(x=>x.status==="confirmed").length;
+ const max=ALL.reduce((m,x)=>(x.impact_people||0)>(m.impact_people||0)?x:m,ALL[0]);
+ $("cards").innerHTML=[["收錄事件",ALL.length+" 起"],["發布資安重訊（MOPS）",mops+" 起"],["已確認資料遭讀取／擷取",conf+" 起"],["單一事件最大可能影響",(max.impact_people/10000).toFixed(1)+" 萬人<br><small>"+esc(max.org)+"</small>"]]
+  .map(([l,n])=>`<div class="card"><div class="l">${l}</div><div class="n">${n}</div></div>`).join("");
+ $("legend").innerHTML=Object.values(ST).map(([l,c])=>`<span class="dot" style="background:${c}"></span>${l}`).join("");
+ const byM=Array.from({length:12},()=>({}));
+ ALL.forEach(x=>{const m=+x.date.slice(5,7)-1;byM[m][x.status]=(byM[m][x.status]||0)+1});
+ const maxN=Math.max(...byM.map(o=>Object.values(o).reduce((a,b)=>a+b,0)),1);
+ $("chart").innerHTML=byM.map((o,i)=>`<button class="bar" title="${i+1}月" onclick="jump(${i+1})">${Object.keys(ST).map(s=>o[s]?`<div class="seg" style="height:${o[s]/maxN*100}%;background:${ST[s][1]}"></div>`:"").join("")}</button>`).join("");
+ $("months").innerHTML=byM.map((_,i)=>`<span>${i+1}月</span>`).join("");
+ const h1=ALL.filter(x=>x.date<"2026-07-01").length,h2=ALL.length-h1;
+ $("halves").textContent=`上半年月平均 ${(h1/6).toFixed(1)} 起 · 下半年月平均 ${(h2/6).toFixed(1)} 起`;
+ const sc={};ALL.forEach(x=>sc[x.status]=(sc[x.status]||0)+1);
+ $("status").innerHTML='<option value="">全部狀態（'+ALL.length+'）</option>'+Object.keys(ST).map(s=>`<option value="${s}">${ST[s][0]}（${sc[s]||0}）</option>`).join("");
+ const ic={};ALL.forEach(x=>ic[x.industry]=(ic[x.industry]||0)+1);
+ $("industry").innerHTML='<option value="">全部產業（'+ALL.length+'）</option>'+Object.entries(ic).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<option value="${esc(k)}">${esc(k)}（${v}）</option>`).join("");
+ ["period","status","industry","mopsOnly","kw","sort"].forEach(id=>$(id).addEventListener("input",render));
+ render();
+});
+function jump(m){const el=document.getElementById("m"+m);if(el)el.scrollIntoView({behavior:"smooth"})}
+function render(){
+ const now=new Date(),p=$("period").value;
+ let rows=ALL.filter(x=>{
+  if(p==="h1"&&x.date>="2026-07-01")return false;
+  if(p==="h2"&&x.date<"2026-07-01")return false;
+  if((p==="30"||p==="7")&&(now-new Date(x.date))/864e5>+p)return false;
+  if($("status").value&&x.status!==$("status").value)return false;
+  if($("industry").value&&x.industry!==$("industry").value)return false;
+  if($("mopsOnly").checked&&!(x.stock_code||"").trim())return false;
+  const kw=$("kw").value.trim();
+  if(kw&&!(x.org+x.summary+x.industry+(x.vendor||"")).includes(kw))return false;
+  return true});
+ rows.sort((a,b)=>$("sort").value==="desc"?(a.date<b.date?1:-1):(a.date>b.date?1:-1));
+ $("count").textContent=`共 ${rows.length} 起事件`;
+ let html="",cur="";
+ rows.forEach(x=>{
+  const m=+x.date.slice(5,7);
+  if(m!==cur){cur=m;html+=`<h2 class="month" id="m${m}">${m} 月</h2><div class="tl">`}
+  html+=`<div class="item"><div class="date">${x.date.slice(5).replace("-","/")}</div>
+   <span class="org">${esc(x.org)}</span> <span class="tag st-${x.status}">${ST[x.status]?ST[x.status][0]:esc(x.status)}</span>
+   <p class="sum">${esc(x.summary)}</p>
+   <span class="tag">${esc(x.industry)}</span>${(x.stock_code||"").trim()?`<span class="tag mops">重訊 ${esc(x.stock_code)}</span>`:""}${x.vendor?`<span class="tag">經 ${esc(x.vendor)}</span>`:""}
+   ${(x.followups||[]).length?`<div class="follow">${x.followups.map(f=>esc(f.date||"")+" "+esc(f.text||f)).join("<br>")}</div>`:""}
+   <div>${(x.sources||[]).map(s=>`<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join("")}</div></div>`});
+ $("list").innerHTML=html+"</div>";
+}
+</script></body></html>
