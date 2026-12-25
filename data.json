@@ -1,6 +1,6 @@
 {
-  "dataUpdatedAt": "2026-12-25T03:52:47.204415Z",
-  "lastCheckedAt": "2026-12-25T03:52:47.204415Z",
+  "dataUpdatedAt": "2026-12-25T06:00:33.053Z",
+  "lastCheckedAt": "2026-12-25T06:00:33.053Z",
   "incidents": [
     {
       "date": "2026-01-02",
@@ -1262,6 +1262,10 @@
         {
           "name": "iThome 資安重訊",
           "url": "https://www.ithome.com.tw/tags/%E8%B3%87%E5%AE%89%E9%87%8D%E8%A8%8A?page=5"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=otc&co_id=5465&seq_no=1&spoke_date=20260830&spoke_time=193635"
         }
       ],
       "status": "investigating",
@@ -1580,6 +1584,10 @@
         {
           "name": "鉅亨網（MOPS 重訊）",
           "url": "https://news.cnyes.com/news/id/6623940"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=6128&seq_no=1&spoke_date=20261007&spoke_time=181035"
         }
       ],
       "status": "no_leak",
@@ -1691,6 +1699,10 @@
         {
           "name": "iThome 資安週報 1019~1022",
           "url": "https://www.ithome.com.tw/news/179896"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=otc&co_id=6242&seq_no=1&spoke_date=20261021&spoke_time=090422"
         }
       ],
       "status": "investigating",
@@ -1848,6 +1860,10 @@
         {
           "name": "iThome 資安週報 1027~1030",
           "url": "https://www.ithome.com.tw/news/180112"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=1&step=2&off=1&TYPEK=otc&co_id=5903&spoke_date=20261029&spoke_time=191307&seq_no=1"
         }
       ],
       "status": "confirmed",
@@ -1913,6 +1929,10 @@
         {
           "name": "iThome 資安週報 1102~1106",
           "url": "https://www.ithome.com.tw/news/180291"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=otc&co_id=6856&seq_no=1&spoke_date=20261030&spoke_time=190131"
         }
       ],
       "status": "no_leak",
@@ -2043,6 +2063,10 @@
         {
           "name": "iThome 資安週報 1102~1106",
           "url": "https://www.ithome.com.tw/news/180291"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=otc&co_id=4128&seq_no=4&spoke_date=20261103&spoke_time=215832"
         }
       ],
       "status": "investigating",
@@ -2154,6 +2178,10 @@
         {
           "name": "iThome 資安週報 1109~1113",
           "url": "https://www.ithome.com.tw/news/180500"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?TYPEK=rotc&co_id=6886&firstin=1&off=1&seq_no=2&spoke_date=20261105&spoke_time=152650&step=2"
         }
       ],
       "status": "investigating",
@@ -2219,6 +2247,10 @@
         {
           "name": "ai-coding.wiselychen.com",
           "url": "https://ai-coding.wiselychen.com/cybersecurity-2026-q4-saas-supply-chain-ai-agent/"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=1&step=2&off=1&TYPEK=sii&co_id=2371&spoke_date=20261117&spoke_time=185956&seq_no=2"
         }
       ],
       "status": "investigating",
@@ -2391,6 +2423,10 @@
         {
           "name": "iThome",
           "url": "https://www.ithome.com.tw/news/181026"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=true&TYPEK=sii&year=115&month=11&co_id=2887&spoke_date=20261130&spoke_time=214439&seq_no=5&step=2&off=1"
         }
       ],
       "status": "confirmed",
@@ -2414,6 +2450,10 @@
         {
           "name": "iThome",
           "url": "https://www.ithome.com.tw/news/181026"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=true&step=2&year=115&month=11&b_date=30&e_date=30&co_id=1707&TYPEK=sii&seq_no=1&spoke_time=172937&spoke_date=20261130"
         }
       ],
       "status": "confirmed",
@@ -2778,6 +2818,10 @@
         {
           "date": "2026-12-25",
           "text": "衛福部長石崇良表示正與數發部合作釐清資料真實性，已通知國內電子病歷與醫療資訊廠商啟動安全性掃描及弱點掃描，目前尚未接獲外洩通報；衛福部並已聯絡資安署、向檢調報案，清查系統痕跡與比對流出樣本。"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "衛福部長石崇良表示已與數發部合作釐清資料真實性，並通知國內電子病歷及醫療資訊系統廠商啟動內部資安掃描、發現異常須通報，目前尚未接獲資料外洩通報。"
         }
       ],
       "id": 125,
@@ -2817,12 +2861,16 @@
         {
           "name": "自由時報",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5683366"
+        },
+        {
+          "name": "華視新聞網（中央社）",
+          "url": "https://news.cts.com.tw/cna/life/202612/202612243115711.html"
         }
       ],
       "status": "claimed",
       "stock_code": null,
-      "summary": "中國大陸地下交易論壇賣家聲稱握有99個資料庫、總計4,227,612筆台灣基層診所病患資料並開價2,000美元，涉及HIS／CMS醫療後台病患主檔，尚未證實。",
-      "vendor": "HIS／CMS 醫療資訊系統"
+      "summary": "中國大陸地下交易論壇有賣家聲稱握有99個資料庫、逾422萬筆台灣基層診所病患資料並開價兜售，衛福部表示僅屬駭客主張、該論壇過去曾拼湊假資料，真偽仍待清查比對。",
+      "vendor": "HIS／CMS 醫療資訊系統廠商"
     },
     {
       "date": "2026-12-24",
