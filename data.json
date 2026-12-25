@@ -366,6 +366,10 @@
    "org": "驊陞科技",
    "sources": [
     {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173616&SPOKE_DATE=20260202&COMPANY_ID=6272"
+    },
+    {
      "name": "iThome資安日報",
      "url": "https://www.ithome.com.tw/news/173739"
     },
@@ -1553,6 +1557,44 @@
    "vendor": ""
   },
   {
+   "date": "2026-08-13",
+   "followups": [],
+   "id": 215,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "台灣政府機關及能源公司",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/178145"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "中國駭客以AI自主攻擊框架7月初4天12波攻擊，破解85組政府員工帳密、取得逾2,564筆人員資料，波及核安會及至少7家能源公司，資安署8月13日證實。",
+   "vendor": null
+  },
+  {
+   "date": "2026-08-14",
+   "followups": [],
+   "id": 216,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "新永安有線電視",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/178347"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "監控畫面服務遭駭，駭客聲稱掌握警方900支攝影機畫面，經追查為該公司查修查詢網頁，公司稱無存放個人資料。",
+   "vendor": null
+  },
+  {
    "date": "2026-08-19",
    "followups": [],
    "id": 79,
@@ -1760,6 +1802,25 @@
    "vendor": ""
   },
   {
+   "date": "2026-09-05",
+   "followups": [],
+   "id": 217,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "國家中山科學研究院",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/178884"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "採購網大量派送過期採購資訊，改判為委外廠商私設隱蔽排程管理介面遭境外IP破解觸發，屬外部攻擊事件。",
+   "vendor": null
+  },
+  {
    "date": "2026-09-07",
    "followups": [],
    "id": 148,
@@ -1776,6 +1837,25 @@
    "status": "investigating",
    "stock_code": "6136",
    "summary": "子公司格帝控股部分伺服器遭勒索病毒攻擊，ERP等系統無法正常運作，已斷網隔離並陸續復原。",
+   "vendor": null
+  },
+  {
+   "date": "2026-09-08",
+   "followups": [],
+   "id": 218,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "城邦媒體控股集團",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/178884"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "網站及線上服務遭攻擊，部分服務暫停。",
    "vendor": null
   },
   {
@@ -1932,6 +2012,25 @@
    "vendor": null
   },
   {
+   "date": "2026-09-18",
+   "followups": [],
+   "id": 219,
+   "impact_people": null,
+   "industry": "教育",
+   "is_mops": false,
+   "org": "國立中央大學",
+   "sources": [
+    {
+     "name": "民視新聞",
+     "url": "https://sport.ftvnews.com.tw/news/detail/2026917W0723"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": null,
+   "summary": "駭客於Breach Forums兜售學生個資與研究資料並公開樣本，校方稱未發現入侵跡象，不排除公開資訊彙整。",
+   "vendor": null
+  },
+  {
    "date": "2026-09-19",
    "followups": [],
    "id": 85,
@@ -2014,6 +2113,25 @@
    "stock_code": "",
    "summary": "線上購物商店部分環境遭未授權存取，部分客戶聯絡資訊與訂單紀錄可能遭存取，不涉信用卡與金融資訊，影響規模未公布。",
    "vendor": ""
+  },
+  {
+   "date": "2026-09-24",
+   "followups": [],
+   "id": 220,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "臺北市政府工務局大地工程處",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202610020241.aspx"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "官方臉書粉專遭盜用並連續發布中國AI短劇，管理權限被移除，已報案通報資安署，10月2日取回。",
+   "vendor": null
   },
   {
    "date": "2026-09-29",
@@ -2698,6 +2816,25 @@
    "vendor": ""
   },
   {
+   "date": "2026-11-02",
+   "followups": [],
+   "id": 221,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "meepShop",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180209"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "開店平台凌晨遭外部惡意攻擊，多家品牌部分訂單資料可能遭未經授權取得，未涉及完整信用卡號與登入密碼。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-03",
    "followups": [],
    "id": 113,
@@ -2888,6 +3025,25 @@
    "stock_code": "7551",
    "summary": "GMB 系統遭網路攻擊，已啟動應變調查，初步影響限於 GMB 系統，未發現擴及其他系統。",
    "vendor": ""
+  },
+  {
+   "date": "2026-11-05",
+   "followups": [],
+   "id": 222,
+   "impact_people": null,
+   "industry": "教育",
+   "is_mops": false,
+   "org": "澔學學習（ischool校務系統）",
+   "sources": [
+    {
+     "name": "澔學學習資安事件說明",
+     "url": "https://www.jsm.kh.edu.tw/upload/191/101_71204/47552278_11511100001_ATT1.pdf"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "校務系統遭第三方入侵並留後門，波及台中多所高中及高雄國中，學生、家長、教職員姓名與聯絡方式恐外洩。",
+   "vendor": null
   },
   {
    "date": "2026-11-06",
@@ -3137,6 +3293,63 @@
    "vendor": "CYBERBIZ"
   },
   {
+   "date": "2026-11-09",
+   "followups": [],
+   "id": 223,
+   "impact_people": 72702,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "外交部領事事務局",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/180500"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "部分網站遭駭，72,702個護照大頭照檔案、26,072個駐紐約辦事處驗證授權書掃描檔及774件ABTC申請資料遭未經授權取得。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-09",
+   "followups": [],
+   "id": 224,
+   "impact_people": 690000,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "易遊網",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/ahel/202611090202.aspx"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "會員中心遭外部網路攻擊，逾69萬人歷史訂單聯絡資料受影響，涉及姓名、電郵、電話及訂購資訊。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-09",
+   "followups": [],
+   "id": 225,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "網絡行動科技netiCRM",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/180500"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "服務商內部管理主機遭駭，NGO客戶聯絡人、方案、帳務資料及客服紀錄遭竊，未發現捐款人資料外洩。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-10",
    "followups": [],
    "id": 169,
@@ -3194,6 +3407,25 @@
    "vendor": "CYBERBIZ"
   },
   {
+   "date": "2026-11-10",
+   "followups": [],
+   "id": 226,
+   "impact_people": null,
+   "industry": "教育",
+   "is_mops": false,
+   "org": "康橋國際學校林口校區",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/180500"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "勒索組織Osiris入侵校務行政系統、部分資料外流並向家長寄恐嚇信，校方斷網隔離、報警並外聘鑑識。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-11",
    "followups": [],
    "id": 172,
@@ -3248,6 +3480,25 @@
    "status": "investigating",
    "stock_code": "3194",
    "summary": "Web系統遭網路攻擊，影響範圍限於Web系統，尚未發現擴及其他系統。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-11",
+   "followups": [],
+   "id": 227,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "立富康LifeCOM",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180755"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "內部管理帳密遭盜用，攻擊者以自動化程式逐筆查詢訂單資料，波及Relove等合作品牌。",
    "vendor": null
   },
   {
@@ -3365,6 +3616,44 @@
    "vendor": null
   },
   {
+   "date": "2026-11-12",
+   "followups": [],
+   "id": 228,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "欣亞數位",
+   "sources": [
+    {
+     "name": "欣亞數位官方公告",
+     "url": "https://corp.sinya.com.tw/post/13440/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "系統遭駭客攻擊，部分會員訂單資料可能遭取得並被用於冒名詐騙訊息，已防堵通報並調查。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-13",
+   "followups": [],
+   "id": 229,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "鼎泰豐購物網",
+   "sources": [
+    {
+     "name": "經濟日報",
+     "url": "https://money.udn.com/money/amp/story/5612/9877444"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "顧客姓名、電話、電郵、地址及過往訂購資訊可能遭不當取得並被用於假訂單詐騙，已關閉受駭伺服器修補並報案。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-16",
    "followups": [],
    "id": 181,
@@ -3400,6 +3689,25 @@
    "status": "investigating",
    "stock_code": "6272",
    "summary": "發現部分資訊系統主機遭受駭客攻擊，部分主機及相關系統受影響，已隔離防護並進行檢查復原。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-16",
+   "followups": [],
+   "id": 230,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "內政部消防署及桃園市消防局",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202611160099.aspx"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "駭客自4月起以AI代理入侵救災救護派遣系統，竊取報案時間、地點、案類等資料轉賣殯葬業者，檢調公布破獲。",
    "vendor": null
   },
   {
@@ -3465,6 +3773,44 @@
    "status": "investigating",
    "stock_code": "1716",
    "summary": "線上購物官網會員反映疑似個資外洩，初步了解與委外電商平台廠商系統相關，公司資訊系統未受影響。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-17",
+   "followups": [],
+   "id": 231,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "Shopline商線科技",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/180857"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "部分商店出貨資訊疑遭未經授權存取，已阻斷異常途徑，多個品牌接獲通知列入受影響名單。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-17",
+   "followups": [],
+   "id": 232,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "BVShop架值資訊科技",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/180857"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "異常自動化存取致部分商家訂單資訊遭未經授權存取，涉及姓名、電話、電郵、地址及交易金額。",
    "vendor": null
   },
   {
@@ -3567,6 +3913,44 @@
    "vendor": "伊比薩"
   },
   {
+   "date": "2026-11-19",
+   "followups": [],
+   "id": 233,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": true,
+   "org": "全國電子",
+   "sources": [
+    {
+     "name": "iThome資安週報",
+     "url": "https://www.ithome.com.tw/news/180681"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": "6281",
+   "summary": "會員收到含真實姓名、電郵及會員卡號的假訂單釣魚郵件，資料來源待查。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-19",
+   "followups": [],
+   "id": 234,
+   "impact_people": null,
+   "industry": "教育",
+   "is_mops": false,
+   "org": "NTU COOL（國立臺灣大學）",
+   "sources": [
+    {
+     "name": "NTU COOL官方公告",
+     "url": "https://www.dlc.ntu.edu.tw/2026/11/21/ntu-cool%E3%80%9111-22%EF%BC%88%E6%97%A5%EF%BC%890800-2000-%E8%B3%87%E5%AE%89%E7%B6%AD%E8%AD%B7%E5%81%9C%E6%A9%9F%E8%AA%AA%E6%98%8E-scheduled-security-maintenance-and-service-downtime-on-s/"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "接獲資安通報後緊急下線，清查受影響主機與入侵途徑、更換金鑰重建服務，未公布個資外洩範圍。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-21",
    "followups": [],
    "id": 188,
@@ -3586,6 +3970,25 @@
    "vendor": null
   },
   {
+   "date": "2026-11-21",
+   "followups": [],
+   "id": 235,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "馬修嚴選",
+   "sources": [
+    {
+     "name": "TVBS新聞",
+     "url": "https://news.tvbs.com.tw/life/4058080"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "官網異常，部分會員基本聯絡資訊及訂單資料遭未經授權存取並被用於假訂單詐騙，已封鎖通知並通報。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-23",
    "followups": [],
    "id": 189,
@@ -3602,6 +4005,63 @@
    "status": "confirmed",
    "stock_code": "7955",
    "summary": "官方購物網站遭自動化攻擊入侵，疑似第三方不當存取部分會員資料並冒名聯繫消費者。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-23",
+   "followups": [],
+   "id": 236,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "PayNow立吉富線上金流",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180833"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "電子發票主機遭入侵，兩階段批次讀取發票資料，約500家商家、281萬張電子發票受影響。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-24",
+   "followups": [],
+   "id": 237,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "統一速達黑貓宅急便",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180787"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "委外系統廠商摩奇創意後臺遭未經授權存取，部分官網預約寄件民眾姓名、電話等個資外洩。",
+   "vendor": "摩奇創意"
+  },
+  {
+   "date": "2026-11-24",
+   "followups": [],
+   "id": 238,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "義大遊樂世界",
+   "sources": [
+    {
+     "name": "TechRitual Security",
+     "url": "https://www.techritual.com/security/en/news/data-breach-606694/"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "消費者反映冒名訂單及扣款詐騙信，業者研判資料庫可能遭攻擊致個資外洩，已停線上商城通報報案。",
    "vendor": null
   },
   {
@@ -3710,6 +4170,44 @@
    "stock_code": null,
    "summary": "網購系統遭攻擊，會員及訂單資料可能遭擷取，未發現金融資料外洩。",
    "vendor": "委外廠商"
+  },
+  {
+   "date": "2026-11-27",
+   "followups": [],
+   "id": 239,
+   "impact_people": null,
+   "industry": "教育",
+   "is_mops": false,
+   "org": "國立東華大學",
+   "sources": [
+    {
+     "name": "東華大學校園公告",
+     "url": "https://announce.ndhu.edu.tw/mail_display.php?timestamp=1795767508"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "校外駭客竊取e學苑帳號入侵系統並持續攻擊校內核心系統，校方阻絕校外連線。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-28",
+   "followups": [],
+   "id": 240,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "全聯福利中心（舊版PXGo App）",
+   "sources": [
+    {
+     "name": "科技新報",
+     "url": "https://technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "已停用之舊版App疑似遭未經授權存取，簡訊通知會員，稱未涉及帳號密碼及付款資訊。",
+   "vendor": null
   },
   {
    "date": "2026-11-29",
@@ -3843,6 +4341,25 @@
    "status": "investigating",
    "stock_code": "3541",
    "summary": "資訊系統疑似遭受駭客網路攻擊，初步評估對營運暫無重大影響，已委請外部第三方專家處理。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-01",
+   "followups": [],
+   "id": 241,
+   "impact_people": null,
+   "industry": "醫療／生技",
+   "is_mops": false,
+   "org": "中國醫藥大學附設醫院",
+   "sources": [
+    {
+     "name": "TVBS新聞",
+     "url": "https://news.tvbs.com.tw/local/4059231"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "醫療資訊系統疑遭網路攻擊，全院掛號、看診、領藥系統當機近3小時，是否個資外洩未證實。",
    "vendor": null
   },
   {
@@ -4011,6 +4528,10 @@
    "org": "健策",
    "sources": [
     {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=105617&SPOKE_DATE=20261211&COMPANY_ID=3653"
+    },
+    {
      "name": "工商時報旺得富",
      "url": "https://wantrich.chinatimes.com/news/20261224900289-420101"
     }
@@ -4037,6 +4558,25 @@
    "status": "confirmed",
    "stock_code": "6902",
    "summary": "監控發現未經授權存取公司程式碼管理平台，已啟動防禦攔阻，潛在影響持續評估。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-11",
+   "followups": [],
+   "id": 242,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "國家科學及技術委員會",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612110039.aspx"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "對外服務應用系統遭外部駭客攻擊，專題研究計畫管理系統受影響，恢復時少數使用者曾看到他人資料，已修正移送司法。",
    "vendor": null
   },
   {
@@ -4077,13 +4617,17 @@
      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=171935&SPOKE_DATE=20261214&COMPANY_ID=1760"
     },
     {
+     "name": "公開資訊觀測站（MOPS）",
+     "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=172043&spoke_date=20261214&co_id=1760"
+    },
+    {
      "name": "Information Security 資安人科技網",
      "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13660"
     }
    ],
    "status": "investigating",
    "stock_code": "1760",
-   "summary": "寶齡富錦發布重訊表示部分資訊系統遭駭客網路攻擊，部分系統及檔案無法正常使用，已採取網路隔離並委請外部資安專家調查。部分受影響系統存有個人資料及內部文件，是否遭不當存取或外洩仍在調查。",
+   "summary": "部分資訊系統遭駭客網路攻擊，部分系統及檔案無法正常使用，已網路隔離並委請外部專家調查，個資是否外洩仍在調查。",
    "vendor": null
   },
   {
@@ -4652,8 +5196,8 @@
    ],
    "status": "claimed",
    "stock_code": null,
-   "summary": "駭客在中國大陸地下交易論壇聲稱握有99個資料庫、總計4,227,612筆台灣基層診所病患資料並開價兜售，涉及HIS／CMS醫療後台病患主檔。衛福部與數發部資安署正調查資料真偽與受影響範圍，尚未證實外洩。",
-   "vendor": "HIS／CMS 醫療資訊系統廠商"
+   "summary": "駭客在中國大陸地下交易論壇聲稱握有99個資料庫、共422萬7,612筆基層診所病患資料並公開兜售，涉及HIS／CMS醫療後台病患主檔，真偽仍待衛福部與數發部資安署清查比對。",
+   "vendor": "HIS／CMS 醫療資訊系統"
   },
   {
    "date": "2026-12-24",
@@ -4683,6 +5227,6 @@
    "vendor": null
   }
  ],
- "dataUpdatedAt": "2026-12-25T06:39:46.483531Z",
- "lastCheckedAt": "2026-12-25T06:39:46.483531Z"
+ "dataUpdatedAt": "2026-12-25T07:12:46.209677Z",
+ "lastCheckedAt": "2026-12-25T07:12:46.209677Z"
 }
