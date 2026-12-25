@@ -31,6 +31,12 @@ h2.month{margin:28px 0 10px;font-size:20px}
 .st-no_leak{background:#174d33;color:#8ff0bb}.st-claimed{background:#3a2c5a;color:#cdb8ff}
 .mops{background:#6b5a12;color:#ffe98a}.follow{background:#0e1d16;border-radius:10px;padding:10px;margin:8px 0;font-size:14px;line-height:1.6}
 a.src{color:#7fd6a8;margin-right:12px;font-size:14px;overflow-wrap:anywhere}
+.insight{background:#0e1d16;border:1px solid #1f4d3a;border-radius:16px;padding:16px;margin:18px 0;width:100%}
+.insight h2{margin:0 0 6px;font-size:20px}.insight p{line-height:1.7;color:#d7e6dd;margin:8px 0;overflow-wrap:anywhere}
+.insight .cards{margin:12px 0}.insight .card{background:#12241c}
+.mini{display:flex;align-items:flex-end;gap:6px;height:90px;margin:10px 0 4px;width:100%}
+.mini .col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.mini .rest{background:#2a5a44;width:100%}.mini .chain{background:#e0a832;width:100%}
 footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px;overflow-wrap:anywhere}
 @media(max-width:480px){.tl{margin-left:48px;padding-left:12px}.date{left:-60px;width:42px;font-size:14px}.item::before{left:-19px}.card{padding:12px}}
 </style></head><body><div class="wrap">
@@ -41,6 +47,7 @@ footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px;overflow-wra
 <div class="legend" id="legend"></div>
 <div class="chart" id="chart"></div><div class="months" id="months"></div>
 <p class="sub" id="halves"></p>
+<section class="insight" id="insight"><h2>年度洞察：委外連鎖另外拆出來算</h2><div id="insightBody">載入中…</div></section>
 <div class="filters">
 <select id="period"><option value="all">全年</option><option value="h1">上半年</option><option value="h2">下半年</option><option value="30">近30天</option><option value="7">近7天</option></select>
 <select id="status"><option value="">全部狀態</option></select>
@@ -77,6 +84,32 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  $("months").innerHTML=byM.map((_,i)=>`<span>${i+1}月</span>`).join("");
  const h1=ALL.filter(x=>x.date<"2026-07-01").length,h2=ALL.length-h1;
  $("halves").textContent=`上半年月平均 ${(h1/6).toFixed(1)} 起 · 下半年月平均 ${(h2/6).toFixed(1)} 起`;
+ // 年度洞察：全部由 data.json 即時計算，隨同步自動更新
+ const isChain=x=>/cyberbiz|91app/i.test(x.vendor||"");
+ const chain=ALL.filter(isChain);
+ const plat=kw=>ALL.filter(x=>(x.vendor||"").toLowerCase().includes(kw));
+ const cyber=plat("cyberbiz"),app91=plat("91app");
+ const rng=a=>a.length?`${a[0].date.slice(5).replace("-","/")}–${a[a.length-1].date.slice(5).replace("-","/")}`:"—";
+ const byMonth=a=>Array.from({length:12},(_,i)=>a.filter(x=>+x.date.slice(5,7)===i+1).length);
+ const totM=byMonth(ALL),chainM=byMonth(chain);
+ const peakM=totM.indexOf(Math.max(...totM))+1;
+ const sepDec=ALL.filter(x=>+x.date.slice(5,7)>=9).length;
+ const fin=ALL.filter(x=>x.industry==="金融"),finM=byMonth(fin);
+ const finLate=fin.filter(x=>+x.date.slice(5,7)>=11).length;
+ const pct=(a,b)=>b?Math.round(a/b*100):0;
+ const miniMax=Math.max(...totM,1);
+ $("insightBody").innerHTML=`
+ <div class="cards">
+  <div class="card"><div class="l">${peakM} 月（全年高峰）</div><div class="n">${totM[peakM-1]} 起</div><div class="l">佔全年 ${pct(totM[peakM-1],ALL.length)}%，其中委外連鎖 ${chainM[peakM-1]} 起</div></div>
+  <div class="card"><div class="l">委外平台連鎖（CYBERBIZ／91APP）</div><div class="n">${chain.length} 起</div><div class="l">CYBERBIZ ${cyber.length} 起（${rng(cyber)}）· 91APP ${app91.length} 起（${rng(app91)}）</div></div>
+  <div class="card"><div class="l">金融業子集</div><div class="n">${fin.length} 起</div><div class="l">其中 ${finLate} 起集中在 11–12 月</div></div>
+  <div class="card"><div class="l">9–12 月合計</div><div class="n">${sepDec} 起</div><div class="l">佔全年 ${pct(sepDec,ALL.length)}%</div></div>
+ </div>
+ <p>每月事件拆分（<span class="dot" style="background:#e0a832"></span>委外連鎖<span class="dot" style="background:#2a5a44"></span>其他）：同一平台波及多品牌時各品牌分別計算，連鎖月份的筆數不等於獨立攻擊次數，解讀年度形狀時應把連鎖另外拆出來看。</p>
+ <div class="mini">${totM.map((t,i)=>`<div class="col" title="${i+1}月 共${t}起，連鎖${chainM[i]}起"><div class="chain" style="height:${chainM[i]/miniMax*100}%"></div><div class="rest" style="height:${(t-chainM[i])/miniMax*100}%"></div></div>`).join("")}</div>
+ <div class="months">${totM.map((t,i)=>`<span>${i+1}月<br>${t}</span>`).join("")}</div>
+ <p>金融業每月分布：${finM.map((n,i)=>n?`${i+1}月 ${n} 起`:null).filter(Boolean).join("、")}。保險相關含臺灣產物保險、新光人壽電子保單等（以卡片來源為準）。</p>
+ <p>提醒：9–12 月佔比偏高，部分來自揭露與補齊節奏（重訊與媒體集中揭露、事後回溯收錄），不全然代表攻擊在下半年同比例增加；日期為首次公開揭露日，實際遭駭常更早。</p>`;
  const sc={};ALL.forEach(x=>sc[x.status]=(sc[x.status]||0)+1);
  $("status").innerHTML='<option value="">全部狀態（'+ALL.length+'）</option>'+Object.keys(ST).map(s=>`<option value="${s}">${ST[s][0]}（${sc[s]||0}）</option>`).join("");
  const ic={};ALL.forEach(x=>ic[x.industry]=(ic[x.industry]||0)+1);
