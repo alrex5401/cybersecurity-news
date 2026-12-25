@@ -1,6 +1,6 @@
 {
-  "dataUpdatedAt": "2026-12-25T02:16:02.722723Z",
-  "lastCheckedAt": "2026-12-25T02:16:02.722723Z",
+  "dataUpdatedAt": "2026-12-25T03:22:23.727148Z",
+  "lastCheckedAt": "2026-12-25T03:22:23.727148Z",
   "incidents": [
     {
       "date": "2026-01-02",
@@ -81,12 +81,12 @@
       "org": "磐亞",
       "sources": [
         {
-          "name": "MOPS 重訊",
-          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173219&SPOKE_DATE=20260114&COMPANY_ID=4707"
-        },
-        {
           "name": "CyberPlux（引 MOPS 重訊）",
           "url": "https://cyberplux.com/en/advisories/tw-pan-asia-chemical-4707-hosted-website-ddos-2026-01"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173219&SPOKE_DATE=20260114&COMPANY_ID=4707"
         },
         {
           "name": "iThome",
@@ -816,16 +816,16 @@
       "org": "尼得科超眾",
       "sources": [
         {
+          "name": "MoneyDJ（MOPS 重訊轉載）",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=14c6d111-9104-412c-97a2-59cfa2ff59e4"
+        },
+        {
           "name": "MOPS 重訊",
           "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=191133&SPOKE_DATE=20260622&COMPANY_ID=6230"
         },
         {
           "name": "iThome 資安週報",
           "url": "https://www.ithome.com.tw/news/176892"
-        },
-        {
-          "name": "MoneyDJ（MOPS 重訊轉載）",
-          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=14c6d111-9104-412c-97a2-59cfa2ff59e4"
         }
       ],
       "status": "investigating",
@@ -1574,12 +1574,12 @@
       "org": "上福（子公司 Katun Corporation）",
       "sources": [
         {
-          "name": "MOPS 重訊",
-          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=6128&seq_no=1&spoke_date=20261007&spoke_time=181035"
-        },
-        {
           "name": "鉅亨網（MOPS 重訊）",
           "url": "https://news.cnyes.com/news/id/6623940"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=sii&co_id=6128&seq_no=1&spoke_date=20261007&spoke_time=181035"
         }
       ],
       "status": "no_leak",
@@ -1796,12 +1796,12 @@
       "org": "柏文",
       "sources": [
         {
-          "name": "MOPS 重訊",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st02?step=1&off=1&firstin=1&TYPEK=sii&i=1&h10=%AC%66%A4%E5&h11=8462&h12=20261023&h13=161221&h14=%BB%A1%A9%FA%A5%BB%A4%BD%A5%71%B9%71%A4%6C%B0%D3%AB%B0%BD%75%A4%57%A5%AD%A5%78%A9%65%A5%7E%AA%41%B0%C8%BC%74%B0%D3%B8%EA%A6%77%A8%C6%A5%F3%A4%CE%B7%7C%AD%FB%0D%0A%A4%CF%AC%4D%BA%C3%A6%FC%B9%71%A4%6C%B0%D3%AB%B0%AD%71%B3%E6%B8%EA%AE%C6%A5%7E%AC%AA%A4%A7%B3%42%B2%7A%B1%A1%A7%CE&h15=1&pgname=t05st02"
-        },
-        {
           "name": "BigGo 財經（MOPS 重訊）",
           "url": "https://finance.biggo.com.tw/news/twse_major_8462_1151023_161221"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st02?step=1&off=1&firstin=1&TYPEK=sii&i=1&h10=%AC%66%A4%E5&h11=8462&h12=20261023&h13=161221&h14=%BB%A1%A9%FA%A5%BB%A4%BD%A5%71%B9%71%A4%6C%B0%D3%AB%B0%BD%75%A4%57%A5%AD%A5%78%A9%65%A5%7E%AA%41%B0%C8%BC%74%B0%D3%B8%EA%A6%77%A8%C6%A5%F3%A4%CE%B7%7C%AD%FB%0D%0A%A4%CF%AC%4D%BA%C3%A6%FC%B9%71%A4%6C%B0%D3%AB%B0%AD%71%B3%E6%B8%EA%AE%C6%A5%7E%AC%AA%A4%A7%B3%42%B2%7A%B1%A1%A7%CE&h15=1&pgname=t05st02"
         }
       ],
       "status": "investigating",
@@ -2171,12 +2171,12 @@
       "org": "知識科技",
       "sources": [
         {
-          "name": "MOPS 重訊",
-          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=211612&SPOKE_DATE=20261105&COMPANY_ID=7551"
-        },
-        {
           "name": "MoneyDJ（MOPS 重訊）",
           "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=314b503f-2653-4f8e-873b-410f6d04bcb5"
+        },
+        {
+          "name": "MOPS 重訊",
+          "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=211612&SPOKE_DATE=20261105&COMPANY_ID=7551"
         }
       ],
       "status": "investigating",
@@ -2770,6 +2770,10 @@
         {
           "date": "2026-12-25",
           "text": "衛福部表示已掌握疑似台灣診所病患個資遭兜售情資，將與數發部資安署合作取得資料並比對診所資訊，釐清是否確實外洩；資安署亦表示正釐清受影響範圍與資料真實性，健保署提醒健保卡異常只會以書信公文告知，勿理會電話、簡訊或LINE通知。"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "衛福部長石崇良表示，衛福部已與數發部合作釐清資料真實性，並通知國內電子病歷及醫療資訊系統廠商全面啟動內部資安掃描；目前尚未接獲資料外洩通報，實際受影響範圍仍在清查中。"
         }
       ],
       "id": 125,
@@ -2797,12 +2801,20 @@
         {
           "name": "自由時報",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5683171"
+        },
+        {
+          "name": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9961687"
+        },
+        {
+          "name": "TVBS新聞網（中央社）",
+          "url": "https://news.tvbs.com.tw/life/4070296"
         }
       ],
       "status": "claimed",
       "stock_code": null,
-      "summary": "地下交易論壇賣家聲稱握有99個資料庫、共422萬7,612筆基層診所病患資料並開價販售，涉及HIS／CMS醫療後台病患主檔，資料真偽與受影響院所仍待查證。",
-      "vendor": "HIS／CMS 平台"
+      "summary": "駭客在中國大陸地下交易論壇聲稱握有99個資料庫、共4,227,612筆台灣基層診所病患資料並開價兜售，資料疑涉及HIS／CMS醫療後台病患主檔。衛福部與數發部資安署正釐清資料真實性與受影響範圍，尚未證實外洩。",
+      "vendor": "HIS／CMS 醫療資訊系統平台"
     },
     {
       "date": "2026-12-24",
@@ -2814,7 +2826,7 @@
       "org": "長榮航太",
       "sources": [
         {
-          "name": "MOPS 重訊",
+          "name": "公開資訊觀測站（MOPS）",
           "url": "https://mops.twse.com.tw/mops/web/t05st02?enterDate=1151224&companyId=2645&serialNumber=1&marketKind=sii"
         },
         {
