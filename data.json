@@ -1,6 +1,6 @@
 {
-  "dataUpdatedAt": "2026-12-25T00:51:14.260Z",
-  "lastCheckedAt": "2026-12-25T00:51:14.260Z",
+  "dataUpdatedAt": "2026-12-25T01:50:44.319Z",
+  "lastCheckedAt": "2026-12-25T01:50:44.319Z",
   "incidents": [
     {
       "date": "2026-01-02",
@@ -2454,6 +2454,10 @@
         {
           "date": "2026-12-24",
           "text": "衛福部晚間表示已聯絡數位發展部資通安全署並向檢調報案，兵分兩路清查電子病歷系統業者有無漏洞與資料遭竊痕跡，並取得流出樣本與診所資料比對；衛福部指出該論壇過去曾多次拼湊假資料，此次真偽尚未確定。"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "衛福部表示已掌握疑似台灣診所病患個資遭兜售情資，將與數發部資安署合作取得資料並比對診所資訊，釐清是否確實外洩；資安署亦表示正釐清受影響範圍與資料真實性，健保署提醒健保卡異常只會以書信公文告知，勿理會電話、簡訊或LINE通知。"
         }
       ],
       "id": 125,
@@ -2469,12 +2473,47 @@
         {
           "name": "中央社",
           "url": "https://www.cna.com.tw/news/ahel/202612240361.aspx"
+        },
+        {
+          "name": "聯合新聞網",
+          "url": "https://udn.com/news/story/7240/9960864"
+        },
+        {
+          "name": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9961430"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683171"
         }
       ],
       "status": "claimed",
       "stock_code": null,
-      "summary": "駭客在地下論壇聲稱握有99個資料庫、逾422萬筆台灣診所病患資料並兜售，疑涉及HIS／CMS醫療後台多租戶資料，真偽尚未證實。",
+      "summary": "地下交易論壇賣家聲稱握有99個資料庫、共422萬7,612筆基層診所病患資料並開價販售，涉及HIS／CMS醫療後台病患主檔，資料真偽與受影響院所仍待查證。",
       "vendor": "HIS／CMS 平台"
+    },
+    {
+      "date": "2026-12-24",
+      "followups": [],
+      "id": 126,
+      "impact_people": null,
+      "industry": "交通",
+      "is_mops": true,
+      "org": "長榮航太",
+      "sources": [
+        {
+          "name": "公開資訊觀測站（MOPS）",
+          "url": "https://mops.twse.com.tw/mops/web/t05st02?enterDate=1151224&companyId=2645&serialNumber=1&marketKind=sii"
+        },
+        {
+          "name": "MoneyDJ理財網",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c2cdc62f-ce4e-4874-97c2-2310dca0f939"
+        }
+      ],
+      "status": "confirmed",
+      "stock_code": "2645",
+      "summary": "長榮航太發布重訊指出，線上學習系統遭異常存取，初步調查涉及員工姓名及公務聯繫資訊。公司已隔離受影響系統並進行資安鑑識，學習系統暫停服務並以替代程序維持訓練，初步評估對財務及業務無影響。",
+      "vendor": null
     }
   ]
 }
