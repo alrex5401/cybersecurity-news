@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-26T06:53:55.787364Z",
+ "dataUpdatedAt": "2026-12-26T09:46:16.615936Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -5288,7 +5288,30 @@
    "stock_code": "2731",
    "summary": "雄獅發布重訊說明資安事件：事實發生日為12月24日，部分系統遭受異常存取，資安團隊偵測後已完成系統控管與防護機制更新，並依法向主管機關通報及請政府執法部門協助處理；各項產品與服務均正常運作，評估對營運尚無重大影響，公司已投保資安保險，並加強提醒旅客反詐騙。",
    "vendor": ""
+  },
+  {
+   "date": "2026-12-26",
+   "followups": [],
+   "id": 246,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": true,
+   "org": "晶豪科",
+   "sources": [
+    {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=151842&SPOKE_DATE=20261226&COMPANY_ID=3006"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4070941"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": "3006",
+   "summary": "晶豪科發布重訊證實部分資訊系統遭受攻擊，駭客組織於暗網宣稱取得部分資料；經查部分資料涉及外洩，內容與影響程度仍在釐清。公司已啟動資安應變，採取系統隔離、帳號存取管控並啟動備援與復原機制，目前營運正常，初步評估對財務及業務尚無重大影響。",
+   "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-26T06:53:55.787364Z"
+ "lastCheckedAt": "2026-12-26T09:46:16.615936Z"
 }
