@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-27T08:17:44.416335Z",
+ "dataUpdatedAt": "2026-12-27T21:53:27.256763Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -5342,7 +5342,26 @@
    "stock_code": "3006",
    "summary": "晶豪科發布重訊證實部分資訊系統遭受攻擊，駭客組織於暗網宣稱取得部分資料；經查部分資料涉及外洩，內容與影響程度仍在釐清。公司已啟動資安應變，採取系統隔離、帳號存取管控並啟動備援與復原機制，目前營運正常，初步評估對財務及業務尚無重大影響。",
    "vendor": null
+  },
+  {
+   "date": "2026-12-28",
+   "followups": [],
+   "id": 248,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": true,
+   "org": "華邦電",
+   "sources": [
+    {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=005705&SPOKE_DATE=20261228&COMPANY_ID=2344"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": "2344",
+   "summary": "華邦電發布重訊說明資安事故：事實發生日為12月27日，部分資訊系統遭不明人士未經授權存取；公司已啟動資安事件應變，採取隔離、防護及存取管控並進行調查與鑑識，截至目前對營運與財務無重大影響，是否涉及資料外洩及實際影響程度仍在調查評估中。",
+   "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-27T08:17:44.416335Z"
+ "lastCheckedAt": "2026-12-27T21:53:27.256763Z"
 }
