@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-26T13:51:25.503943Z",
+ "dataUpdatedAt": "2026-12-27T08:17:44.416335Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -5002,6 +5002,29 @@
    "vendor": null
   },
   {
+   "date": "2026-12-23",
+   "followups": [],
+   "id": 247,
+   "impact_people": null,
+   "industry": "政府機關",
+   "is_mops": false,
+   "org": "經濟部國際貿易署",
+   "sources": [
+    {
+     "name": "中華經濟研究院公告",
+     "url": "https://www.cier.edu.tw/en/issues-en/34401/"
+    },
+    {
+     "name": "經濟部國際貿易署新聞稿",
+     "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=40&pid=823291"
+    }
+   ],
+   "status": "no_leak",
+   "stock_code": null,
+   "summary": "原委託中華經濟研究院建置、已於2026年1月30日停止服務的「WTO及RTA中心」網站，舊網域 wtocenter.org.tw 遭不明第三方搶注並複製舊版網頁冒名架設；貿易署已通報資安主管機關，中經院向 Cloudflare 與 TWNIC 申訴下架，未涉及官方系統資料外洩。",
+   "vendor": "中華經濟研究院"
+  },
+  {
    "date": "2026-12-24",
    "followups": [],
    "id": 123,
@@ -5321,5 +5344,5 @@
    "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-26T13:51:25.503943Z"
+ "lastCheckedAt": "2026-12-27T08:17:44.416335Z"
 }
