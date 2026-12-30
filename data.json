@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-30T00:52:21.855558Z",
+ "dataUpdatedAt": "2026-12-30T08:54:55.556814Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -5292,6 +5292,10 @@
     {
      "name": "自由時報",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5686526"
+    },
+    {
+     "name": "Healthcare+ B2B 全球醫療採購網",
+     "url": "https://www.taiwan-healthcare.org/zh/news-detail?id=0tqu2mzw77dtga09"
     }
    ],
    "status": "claimed",
@@ -5547,9 +5551,18 @@
   },
   {
    "date": "2026-12-29",
-   "followups": [],
+   "followups": [
+    {
+     "date": "2026-12-30",
+     "text": "數發部自12月30日上午10時起開放個資影響查詢服務，供民眾確認自身資料是否受本次事件影響，並提醒不會以簡訊、電子郵件或通訊軟體通知當事人，慎防假冒查詢連結的詐騙。"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "內政部表示戶役政系統並無被駭；民眾經個資影響查詢系統查證確屬本次外洩對象者，可攜帶身分證、相片及戶口名簿向戶籍地戶政事務所申請變更國民身分證統一編號，經查證無不得變更情形後協助換發證件且免收規費。"
+    }
+   ],
    "id": 255,
-   "impact_people": null,
+   "impact_people": 458986,
    "industry": "政府機關",
    "is_mops": false,
    "org": "數位發展部 MyData 平台",
@@ -5557,13 +5570,44 @@
     {
      "name": "NOWnews今日新聞",
      "url": "https://www.nownews.com/news/6904539"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612290251.aspx"
+    },
+    {
+     "name": "數位時代",
+     "url": "https://www.bnext.com.tw/article/93702/mydata-household-data-breach-check-2026"
+    },
+    {
+     "name": "內政部戶政司",
+     "url": "https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26364299"
     }
    ],
    "status": "confirmed",
    "stock_code": null,
    "summary": "駭客自11月初以每日多次少量讀取方式，繞過委外開發的身分驗證程式，再經內政部戶籍系統API取得戶籍謄本欄位資料，共有45萬8,986戶戶籍資料可能遭不當下載或讀取。數發部12月16日發現異常後阻斷攻擊並停用該驗證程式，12月29日公開說明並致歉，已報請調查局立案調查。",
    "vendor": "委外資訊服務廠商開發之身分驗證程式"
+  },
+  {
+   "date": "2026-12-30",
+   "followups": [],
+   "id": 256,
+   "impact_people": null,
+   "industry": "傳統製造",
+   "is_mops": true,
+   "org": "和泰車",
+   "sources": [
+    {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=162142&SPOKE_DATE=20261230&COMPANY_ID=2207"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": "2207",
+   "summary": "和泰車發布重訊說明教育訓練平台委外服務廠商緯育股份有限公司資安事件：事實發生日為12月30日，廠商系統安全控管缺失，遭第三方未經授權存取及匯出資料，包含員工姓名（除15筆外均已隱碼）、公務用E-mail及14筆手機號碼；不涉及顧客資料，公司自有系統未受影響。公司已啟動資安應變、要求廠商調查與修補漏洞，已向主管機關通報並通知員工進行反詐騙宣導，評估對營運無重大影響。",
+   "vendor": "緯育股份有限公司"
   }
  ],
- "lastCheckedAt": "2026-12-30T00:52:21.855558Z"
+ "lastCheckedAt": "2026-12-30T08:54:55.556814Z"
 }
