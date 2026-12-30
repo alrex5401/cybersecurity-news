@@ -73,7 +73,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  const dates=ALL.map(x=>x.date);
  const upd=(d.lastCheckedAt||d.dataUpdatedAt)?new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(d.lastCheckedAt||d.dataUpdatedAt)):"";
  $("range").textContent=`公開揭露的台灣資安事件，依首次揭露日排列。目前收錄 ${dates[0]} 至 ${dates[dates.length-1]}，每小時自動查證更新。最後檢查：${upd}（台灣時間）`;
- const mops=ALL.filter(x=>(x.stock_code||"").trim()).length;
+ const mops=ALL.filter(x=>x.is_mops).length;
  const conf=ALL.filter(x=>x.status==="confirmed").length;
  const max=ALL.reduce((m,x)=>(x.impact_people||0)>(m.impact_people||0)?x:m,ALL[0]);
  $("cards").innerHTML=[["收錄事件",ALL.length+" 起"],["發布資安重訊（MOPS）",mops+" 起"],["已確認資料遭讀取／擷取",conf+" 起"],["單一事件最大可能影響",(max.impact_people/10000).toFixed(1)+" 萬人<br><small>"+esc(max.org)+"</small>"]]
@@ -128,7 +128,7 @@ function render(){
   if((p==="30"||p==="7")&&(now-new Date(x.date))/864e5>+p)return false;
   if($("status").value&&x.status!==$("status").value)return false;
   if($("industry").value&&x.industry!==$("industry").value)return false;
-  if($("mopsOnly").checked&&!(x.stock_code||"").trim())return false;
+  if($("mopsOnly").checked&&!x.is_mops)return false;
   const kw=$("kw").value.trim();
   if(kw&&!(x.org+x.summary+x.industry+(x.vendor||"")).includes(kw))return false;
   return true});
@@ -141,7 +141,7 @@ function render(){
   html+=`<div class="item"><div class="date">${x.date.slice(5).replace("-","/")}</div>
    <span class="org">${esc(x.org)}</span> <span class="tag st-${x.status}">${ST[x.status]?ST[x.status][0]:esc(x.status)}</span>
    <p class="sum">${esc(x.summary)}</p>
-   <span class="tag">${esc(x.industry)}</span>${(x.stock_code||"").trim()?`<span class="tag mops">重訊 ${esc(x.stock_code)}</span>`:""}${x.vendor?`<span class="tag">經 ${esc(x.vendor)}</span>`:""}
+   <span class="tag">${esc(x.industry)}</span>${x.is_mops?`<span class="tag mops">重訊 ${esc(x.stock_code||"")}</span>`:""}${x.vendor?`<span class="tag">經 ${esc(x.vendor)}</span>`:""}
    ${(x.followups||[]).length?`<div class="follow">${x.followups.map(f=>esc(f.date||"")+" "+esc(f.text||f)).join("<br>")}</div>`:""}
    <div>${(x.sources||[]).map(s=>`<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join("")}</div></div>`});
  $("list").innerHTML=html+(cur!==""?"</div>":"");

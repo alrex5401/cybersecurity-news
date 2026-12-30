@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-28T21:03:17.192600Z",
+ "dataUpdatedAt": "2026-12-30T00:52:21.855558Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -4925,6 +4925,10 @@
     {
      "name": "旺得富理財網",
      "url": "https://wantrich.chinatimes.com/news/20261224900289-420101"
+    },
+    {
+     "name": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C23W0433"
     }
    ],
    "status": "investigating",
@@ -5049,6 +5053,10 @@
     {
      "date": "2026-12-24",
      "text": "金管會晚間證實已收到瑞興銀行重大偶發事件通報，銀行須於7個營業日內函報詳細資料；異常帳戶數量與服務恢復時間尚未說明。"
+    },
+    {
+     "date": "2026-12-28",
+     "text": "瑞興銀行官網公告資安威脅已排除並完成強化措施，網路銀行及行動網路銀行已恢復服務；數位開戶平台現況與異常帳戶數量仍未公開說明。"
     }
    ],
    "id": 124,
@@ -5068,6 +5076,10 @@
     {
      "name": "資安人科技網",
      "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13669"
+    },
+    {
+     "name": "方格子（引述瑞興銀行官網恢復公告）",
+     "url": "https://vocus.cc/article/6b31c378fd897800013eb2e7"
     }
    ],
    "status": "investigating",
@@ -5185,6 +5197,10 @@
     {
      "date": "2026-12-28",
      "text": "衛福部表示已與數位發展部資通安全署共同分析情資並通報調查局介入，要求全台電子病歷及醫療資訊系統業者全面清查系統安全、異常存取紀錄與資料傳輸機制；地方衛生局協助資料比對並啟動個資保護行政調查，資料真偽與影響範圍仍待釐清。"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "衛福部資訊處表示，該網站過去曾有拼湊資料後販售情形，目前先由診所端進行資料比對確認是否確有外洩，已請調查局介入調查，並與數發部資安署合作，要求電子病歷系統業者加強滲透測試、弱點掃描及主動防禦；衛福部已通知全國電子病歷及醫療資訊系統業者全面檢視系統安全與異常存取紀錄。"
     }
    ],
    "id": 125,
@@ -5260,6 +5276,22 @@
     {
      "name": "Newtalk新聞",
      "url": "https://newtalk.tw/news/view/2026-12-28/1079167"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/ahel/202612280245.aspx"
+    },
+    {
+     "name": "中央廣播電臺",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=1060127"
+    },
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/7266/9967882"
+    },
+    {
+     "name": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5686526"
     }
    ],
    "status": "claimed",
@@ -5407,7 +5439,131 @@
    "stock_code": "2945",
    "summary": "三商家購發布重訊說明本公司及子公司資訊安全事件：事實發生日為12月28日，內部系統發生異常密碼重設操作，部分會員帳號遭未經授權變更密碼；子公司三友藥妝部分系統遭外部未授權存取會員及購物訂單相關資料。公司已啟動資安應變及調查、依規定通報，採取會員通知、更新API金鑰及存取憑證、停用受影響資料介面、強化身分驗證等措施；初步查證尚未發現真實交易明細遭利用之具體證據，對財務及業務尚無重大影響，影響仍持續調查中。",
    "vendor": null
+  },
+  {
+   "date": "2026-12-28",
+   "followups": [
+    {
+     "date": "2026-12-29",
+     "text": "受影響用戶陸續收到蝦皮通知信及補償，帳戶入帳500蝦幣並獲5張滿500元折100元優惠券；蝦皮表示尚未接獲資料遭公開揭露、販售或不當利用的具體事證。"
+    }
+   ],
+   "id": 251,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "蝦皮購物",
+   "sources": [
+    {
+     "name": "自由財經",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5686051"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4071758"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aie/202612280283.aspx"
+    },
+    {
+     "name": "自由電子報",
+     "url": "https://3c.ltn.com.tw/news/68837"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "蝦皮購物透過自主資安偵測發現異常存取，涉及2024年1至8月提領撥款作業紀錄及2025年7月5、6日部分聊聊對話，聊聊內容可能包含用戶自行提供的姓名、電話、地址及電子郵件；公司已通報數發部、強化雲端儲存權限控管並個別通知受影響用戶，尚未發現信用卡卡號、驗證碼或登入密碼受影響。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-29",
+   "followups": [],
+   "id": 252,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": false,
+   "org": "台積電",
+   "sources": [
+    {
+     "name": "三立新聞網",
+     "url": "https://www.setn.com/news/1963276"
+    },
+    {
+     "name": "TechRitual 資安",
+     "url": "https://www.techritual.com/security/news/hack-ransomware-977759043/"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": "2330",
+   "summary": "勒索軟體組織 The Gentlemen 將台積電列入資料外洩名單並附約 10 天倒數計時，公開報導指出貼文未附入侵證據、未說明資料規模與類型，台積電尚未公開證實發生資安事件，與 11 月員工資訊事件的關聯亦未證實。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-29",
+   "followups": [],
+   "id": 253,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": false,
+   "org": "日月光投控",
+   "sources": [
+    {
+     "name": "三立新聞網",
+     "url": "https://www.setn.com/news/1963276"
+    },
+    {
+     "name": "TechRitual 資安",
+     "url": "https://www.techritual.com/security/news/hack-ransomware-977759043/"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": "3711",
+   "summary": "勒索軟體組織 The Gentlemen 同步將日月光投控列為攻擊目標，公開報導未見入侵證據或資料規模說明，公司尚未公開證實發生資安事件，屬駭客單方聲稱待證實。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-29",
+   "followups": [],
+   "id": 254,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": false,
+   "org": "矽品精密工業",
+   "sources": [
+    {
+     "name": "三立新聞網",
+     "url": "https://www.setn.com/news/1963276"
+    },
+    {
+     "name": "TechRitual 資安",
+     "url": "https://www.techritual.com/security/news/hack-ransomware-977759043/"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": null,
+   "summary": "勒索軟體組織 The Gentlemen 同步將矽品精密工業列為攻擊目標，公開報導未見入侵證據或資料規模說明，公司尚未公開證實發生資安事件，屬駭客單方聲稱待證實。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-29",
+   "followups": [],
+   "id": 255,
+   "impact_people": null,
+   "industry": "政府機關",
+   "is_mops": false,
+   "org": "數位發展部 MyData 平台",
+   "sources": [
+    {
+     "name": "NOWnews今日新聞",
+     "url": "https://www.nownews.com/news/6904539"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "駭客自11月初以每日多次少量讀取方式，繞過委外開發的身分驗證程式，再經內政部戶籍系統API取得戶籍謄本欄位資料，共有45萬8,986戶戶籍資料可能遭不當下載或讀取。數發部12月16日發現異常後阻斷攻擊並停用該驗證程式，12月29日公開說明並致歉，已報請調查局立案調查。",
+   "vendor": "委外資訊服務廠商開發之身分驗證程式"
   }
  ],
- "lastCheckedAt": "2026-12-28T21:03:17.192600Z"
+ "lastCheckedAt": "2026-12-30T00:52:21.855558Z"
 }
