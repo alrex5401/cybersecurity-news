@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026 台灣資安事件時間軸</title>
+<title>台灣資安事件時間軸</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
 <meta name="description" content="公開揭露的台灣資安事件時間軸，每小時自動查證更新">
@@ -14,7 +14,7 @@ h1{font-size:clamp(24px,6vw,34px);margin:8px 0;overflow-wrap:anywhere}.sub{color
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0;width:100%}
 .card{background:#12241c;border-radius:16px;padding:16px;min-width:0}.card .n{font-size:clamp(26px,7vw,36px);font-weight:800;overflow-wrap:anywhere}.card .l{color:#9db8ab;font-size:14px}
 @media(min-width:768px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:28px 24px 60px}}
-.chart{display:flex;align-items:flex-end;gap:6px;height:180px;margin:12px 0 4px;width:100%}
+.chartwrap{overflow-x:auto;width:100%}.chart{display:flex;align-items:flex-end;gap:6px;height:180px;margin:12px 0 4px;width:100%}
 .bar{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
 .seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:12px;width:100%}.months span{flex:1 1 0;min-width:0;text-align:center}
 .legend{color:#cfe0d6;font-size:13px;margin:8px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px}
@@ -39,19 +39,23 @@ a.src{color:#7fd6a8;margin-right:12px;font-size:14px;overflow-wrap:anywhere}
 .mini{display:flex;align-items:flex-end;gap:6px;height:90px;margin:10px 0 4px;width:100%}
 .mini .col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
 .mini .rest{background:#2a5a44;width:100%}.mini .chain{background:#e0a832;width:100%}
+.cardrow{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;width:100%}
+.icard{flex:0 0 min(320px,85vw);scroll-snap-align:start;background:#12241c;border-radius:14px;padding:14px;max-height:440px;overflow-y:auto;overflow-wrap:anywhere}
+.icard .cdate{color:#7fd6a8;font-weight:700;margin-bottom:6px}
+h3.month{margin:20px 0 8px;font-size:17px;color:#cfe0d6}
 footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px;overflow-wrap:anywhere}
 @media(max-width:480px){.tl{margin-left:48px;padding-left:12px}.date{left:-60px;width:42px;font-size:14px}.item::before{left:-19px}.card{padding:12px}}
 </style></head><body><div class="wrap">
-<h1>2026 台灣資安事件時間軸</h1>
+<h1>台灣資安事件時間軸</h1>
 <p class="sub" id="range">載入中…</p>
 <div class="cards" id="cards"></div>
 <h2>每月公開揭露事件數</h2>
 <div class="legend" id="legend"></div>
-<div class="chart" id="chart"></div><div class="months" id="months"></div>
+<div class="chartwrap"><div class="chart" id="chart"></div><div class="months" id="months"></div></div>
 <p class="sub" id="halves"></p>
-<section class="insight" id="insight"><h2>年度洞察：委外連鎖另外拆出來算</h2><div id="insightBody">載入中…</div></section>
+<section class="insight" id="insight"><h2 id="insightTitle">年度洞察：委外連鎖另外拆出來算</h2><div id="insightBody">載入中…</div></section>
 <div class="filters">
-<select id="period"><option value="all">全年</option><option value="h1">上半年</option><option value="h2">下半年</option><option value="30">近30天</option><option value="7">近7天</option></select>
+<select id="period"><option value="all">全部期間</option><option value="30">近30天</option><option value="7">近7天</option></select>
 <select id="status"><option value="">全部狀態</option></select>
 <select id="industry"><option value="">全部產業</option></select>
 <label><input type="checkbox" id="mopsOnly">只看重訊</label>
@@ -79,39 +83,48 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  $("cards").innerHTML=[["收錄事件",ALL.length+" 起"],["發布資安重訊（MOPS）",mops+" 起"],["已確認資料遭讀取／擷取",conf+" 起"],["單一事件最大可能影響",(max.impact_people/10000).toFixed(1)+" 萬人<br><small>"+esc(max.org)+"</small>"]]
   .map(([l,n])=>`<div class="card"><div class="l">${l}</div><div class="n">${n}</div></div>`).join("");
  $("legend").innerHTML=Object.values(ST).map(([l,c])=>`<span class="dot" style="background:${c}"></span>${l}`).join("");
- const byM=Array.from({length:12},()=>({}));
- ALL.forEach(x=>{const m=+x.date.slice(5,7)-1;byM[m][x.status]=(byM[m][x.status]||0)+1});
+ const ymList=[];{let[y,m]=dates[0].slice(0,7).split("-").map(Number);const[ey,em]=dates[dates.length-1].slice(0,7).split("-").map(Number);while(y<ey||(y===ey&&m<=em)){ymList.push(y+"-"+String(m).padStart(2,"0"));m++;if(m>12){m=1;y++}}}
+ const ymIdx=Object.fromEntries(ymList.map((k,i)=>[k,i]));
+ const byM=ymList.map(()=>({}));
+ ALL.forEach(x=>{const o=byM[ymIdx[x.date.slice(0,7)]];o[x.status]=(o[x.status]||0)+1});
  const maxN=Math.max(...byM.map(o=>Object.values(o).reduce((a,b)=>a+b,0)),1);
- $("chart").innerHTML=byM.map((o,i)=>`<button class="bar" title="${i+1}月" onclick="jump(${i+1})">${Object.keys(ST).map(s=>o[s]?`<div class="seg" style="height:${o[s]/maxN*100}%;background:${ST[s][1]}"></div>`:"").join("")}</button>`).join("");
- $("months").innerHTML=byM.map((_,i)=>`<span>${i+1}月</span>`).join("");
- const h1=ALL.filter(x=>x.date<"2026-07-01").length,h2=ALL.length-h1;
- $("halves").textContent=`上半年月平均 ${(h1/6).toFixed(1)} 起 · 下半年月平均 ${(h2/6).toFixed(1)} 起`;
- // 年度洞察：全部由 data.json 即時計算，隨同步自動更新
+ const chartW=Math.max(ymList.length*30,320);
+ $("chart").style.minWidth=chartW+"px";$("months").style.minWidth=chartW+"px";
+ $("chart").innerHTML=byM.map((o,i)=>`<button class="bar" title="${ymList[i]}" onclick="jump('${ymList[i]}')">${Object.keys(ST).map(s=>o[s]?`<div class="seg" style="height:${o[s]/maxN*100}%;background:${ST[s][1]}"></div>`:"").join("")}</button>`).join("");
+ $("months").innerHTML=ymList.map(k=>`<span>${k.slice(2).replace("-","/")}</span>`).join("");
+ const byYear={};ALL.forEach(x=>{const y=x.date.slice(0,4);byYear[y]=(byYear[y]||0)+1});
+ $("halves").textContent=Object.entries(byYear).map(([y,n])=>`${y} 年 ${n} 起（月平均 ${(n/ymList.filter(k=>k.startsWith(y)).length).toFixed(1)} 起）`).join(" · ");
+ // 年度洞察：全部由 data.json 即時計算，隨同步自動更新；跨年時取最近一個已有 6 個月以上資料的年份
+ const years=[...new Set(ALL.map(x=>x.date.slice(0,4)))];
+ const insightYear=[...years].reverse().find(y=>new Set(ALL.filter(x=>x.date.startsWith(y)).map(x=>x.date.slice(5,7))).size>=6)||years[years.length-1];
+ const YR=ALL.filter(x=>x.date.startsWith(insightYear));
+ $("insightTitle").textContent=`${insightYear} 年度洞察：委外連鎖另外拆出來算`;
  const isChain=x=>/cyberbiz|91app/i.test(x.vendor||"");
- const chain=ALL.filter(isChain);
- const plat=kw=>ALL.filter(x=>(x.vendor||"").toLowerCase().includes(kw));
+ const chain=YR.filter(isChain);
+ const plat=kw=>YR.filter(x=>(x.vendor||"").toLowerCase().includes(kw));
  const cyber=plat("cyberbiz"),app91=plat("91app");
  const rng=a=>a.length?`${a[0].date.slice(5).replace("-","/")}–${a[a.length-1].date.slice(5).replace("-","/")}`:"—";
  const byMonth=a=>Array.from({length:12},(_,i)=>a.filter(x=>+x.date.slice(5,7)===i+1).length);
- const totM=byMonth(ALL),chainM=byMonth(chain);
+ const totM=byMonth(YR),chainM=byMonth(chain);
  const peakM=totM.indexOf(Math.max(...totM))+1;
- const sepDec=ALL.filter(x=>+x.date.slice(5,7)>=9).length;
- const fin=ALL.filter(x=>x.industry==="金融"),finM=byMonth(fin);
+ const sepDec=YR.filter(x=>+x.date.slice(5,7)>=9).length;
+ const fin=YR.filter(x=>x.industry==="金融"),finM=byMonth(fin);
  const finLate=fin.filter(x=>+x.date.slice(5,7)>=11).length;
  const pct=(a,b)=>b?Math.round(a/b*100):0;
  const miniMax=Math.max(...totM,1);
  $("insightBody").innerHTML=`
  <div class="cards">
-  <div class="card"><div class="l">${peakM} 月（全年高峰）</div><div class="n">${totM[peakM-1]} 起</div><div class="l">佔全年 ${pct(totM[peakM-1],ALL.length)}%，其中委外連鎖 ${chainM[peakM-1]} 起</div></div>
+  <div class="card"><div class="l">${peakM} 月（全年高峰）</div><div class="n">${totM[peakM-1]} 起</div><div class="l">佔全年 ${pct(totM[peakM-1],YR.length)}%，其中委外連鎖 ${chainM[peakM-1]} 起</div></div>
   <div class="card"><div class="l">委外平台連鎖（CYBERBIZ／91APP）</div><div class="n">${chain.length} 起</div><div class="l">CYBERBIZ ${cyber.length} 起（${rng(cyber)}）· 91APP ${app91.length} 起（${rng(app91)}）</div></div>
   <div class="card"><div class="l">金融業子集</div><div class="n">${fin.length} 起</div><div class="l">其中 ${finLate} 起集中在 11–12 月</div></div>
-  <div class="card"><div class="l">9–12 月合計</div><div class="n">${sepDec} 起</div><div class="l">佔全年 ${pct(sepDec,ALL.length)}%</div></div>
+  <div class="card"><div class="l">9–12 月合計</div><div class="n">${sepDec} 起</div><div class="l">佔全年 ${pct(sepDec,YR.length)}%</div></div>
  </div>
  <p>每月事件拆分（<span class="dot" style="background:#e0a832"></span>委外連鎖<span class="dot" style="background:#2a5a44"></span>其他）：同一平台波及多品牌時各品牌分別計算，連鎖月份的筆數不等於獨立攻擊次數，解讀年度形狀時應把連鎖另外拆出來看。</p>
  <div class="mini">${totM.map((t,i)=>`<div class="col" title="${i+1}月 共${t}起，連鎖${chainM[i]}起"><div class="chain" style="height:${chainM[i]/miniMax*100}%"></div><div class="rest" style="height:${(t-chainM[i])/miniMax*100}%"></div></div>`).join("")}</div>
  <div class="months">${totM.map((t,i)=>`<span>${i+1}月<br>${t}</span>`).join("")}</div>
  <p>金融業每月分布：${finM.map((n,i)=>n?`${i+1}月 ${n} 起`:null).filter(Boolean).join("、")}。保險相關含臺灣產物保險、新光人壽電子保單等（以卡片來源為準）。</p>
  <p>提醒：9–12 月佔比偏高，部分來自揭露與補齊節奏（重訊與媒體集中揭露、事後回溯收錄），不全然代表攻擊在下半年同比例增加；日期為首次公開揭露日，實際遭駭常更早。</p>`;
+ $("period").innerHTML='<option value="all">全部期間</option>'+years.map(y=>`<option value="${y}">${y} 年</option>`).join("")+'<option value="30">近30天</option><option value="7">近7天</option>';
  const sc={};ALL.forEach(x=>sc[x.status]=(sc[x.status]||0)+1);
  $("status").innerHTML='<option value="">全部狀態（'+ALL.length+'）</option>'+Object.keys(ST).map(s=>`<option value="${s}">${ST[s][0]}（${sc[s]||0}）</option>`).join("");
  const ic={};ALL.forEach(x=>ic[x.industry]=(ic[x.industry]||0)+1);
@@ -119,12 +132,18 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  ["period","status","industry","mopsOnly","kw","sort"].forEach(id=>$(id).addEventListener("input",render));
  render();
 });
-function jump(m){const el=document.getElementById("m"+m);if(el)el.scrollIntoView({behavior:"smooth"})}
+function jump(ym){const el=document.getElementById("m"+ym);if(el)el.scrollIntoView({behavior:"smooth"})}
+function itemInner(x){
+  return `<span class="org">${esc(x.org)}</span> <span class="tag st-${x.status}">${ST[x.status]?ST[x.status][0]:esc(x.status)}</span>
+   <p class="sum">${esc(x.summary)}</p>
+   <span class="tag">${esc(x.industry)}</span>${x.is_mops?`<span class="tag mops">重訊 ${esc(x.stock_code||"")}</span>`:""}${x.vendor?`<span class="tag">經 ${esc(x.vendor)}</span>`:""}
+   ${(x.followups||[]).length?`<div class="follow">${x.followups.map(f=>esc(f.date||"")+" "+esc(f.text||f)).join("<br>")}</div>`:""}
+   <div>${(x.sources||[]).map(s=>`<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join("")}</div>`;
+}
 function render(){
  const now=new Date(),p=$("period").value;
  let rows=ALL.filter(x=>{
-  if(p==="h1"&&x.date>="2026-07-01")return false;
-  if(p==="h2"&&x.date<"2026-07-01")return false;
+  if(/^\d{4}$/.test(p)&&!x.date.startsWith(p))return false;
   if((p==="30"||p==="7")&&(now-new Date(x.date))/864e5>+p)return false;
   if($("status").value&&x.status!==$("status").value)return false;
   if($("industry").value&&x.industry!==$("industry").value)return false;
@@ -132,18 +151,21 @@ function render(){
   const kw=$("kw").value.trim();
   if(kw&&!(x.org+x.summary+x.industry+(x.vendor||"")).includes(kw))return false;
   return true});
- rows.sort((a,b)=>$("sort").value==="desc"?(a.date<b.date?1:-1):(a.date>b.date?1:-1));
+ const desc=$("sort").value==="desc";
+ rows.sort((a,b)=>desc?(a.date<b.date?1:-1):(a.date>b.date?1:-1));
  $("count").textContent=`共 ${rows.length} 起事件`;
- let html="",cur="";
- rows.forEach(x=>{
-  const m=+x.date.slice(5,7);
-  if(m!==cur){if(cur!=="")html+="</div>";cur=m;html+=`<h2 class="month" id="m${m}">${m} 月</h2><div class="tl">`}
-  html+=`<div class="item"><div class="date">${x.date.slice(5).replace("-","/")}</div>
-   <span class="org">${esc(x.org)}</span> <span class="tag st-${x.status}">${ST[x.status]?ST[x.status][0]:esc(x.status)}</span>
-   <p class="sum">${esc(x.summary)}</p>
-   <span class="tag">${esc(x.industry)}</span>${x.is_mops?`<span class="tag mops">重訊 ${esc(x.stock_code||"")}</span>`:""}${x.vendor?`<span class="tag">經 ${esc(x.vendor)}</span>`:""}
-   ${(x.followups||[]).length?`<div class="follow">${x.followups.map(f=>esc(f.date||"")+" "+esc(f.text||f)).join("<br>")}</div>`:""}
-   <div>${(x.sources||[]).map(s=>`<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join("")}</div></div>`});
- $("list").innerHTML=html+(cur!==""?"</div>":"");
+ // 超過半年（以今天往前推 6 個月為界）的案件改左右滑動圖卡，近半年維持直向時間軸
+ const cut=new Date(now.getFullYear(),now.getMonth()-6,1);cut.setDate(Math.min(now.getDate(),new Date(cut.getFullYear(),cut.getMonth()+1,0).getDate()));
+ const cutoff=cut.getFullYear()+"-"+String(cut.getMonth()+1).padStart(2,"0")+"-"+String(cut.getDate()).padStart(2,"0");
+ const recent=rows.filter(x=>x.date>=cutoff),old=rows.filter(x=>x.date<cutoff);
+ const monthGroups=list=>{const g=[];list.forEach(x=>{const ym=x.date.slice(0,7);if(!g.length||g[g.length-1][0]!==ym)g.push([ym,[]]);g[g.length-1][1].push(x)});return g};
+ const recentHtml=monthGroups(recent).map(([ym,list])=>
+  `<h2 class="month" id="m${ym}">${ym.slice(0,4)} 年 ${+ym.slice(5,7)} 月</h2><div class="tl">`+
+  list.map(x=>`<div class="item"><div class="date">${x.date.slice(5).replace("-","/")}</div>${itemInner(x)}</div>`).join("")+"</div>").join("");
+ const oldHtml=old.length?`<h2 class="month">半年前事件（左右滑動圖卡，共 ${old.length} 起）</h2>`+
+  monthGroups(old).map(([ym,list])=>
+  `<h3 class="month" id="m${ym}">${ym.slice(0,4)} 年 ${+ym.slice(5,7)} 月（${list.length} 起）</h3><div class="cardrow">`+
+  list.map(x=>`<div class="icard"><div class="cdate">${x.date}</div>${itemInner(x)}</div>`).join("")+"</div>").join(""):"";
+ $("list").innerHTML=desc?recentHtml+oldHtml:oldHtml+recentHtml;
 }
 </script></body></html>
