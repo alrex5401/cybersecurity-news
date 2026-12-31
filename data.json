@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-30T14:52:07.124969Z",
+ "dataUpdatedAt": "2026-12-31T11:19:31.120062Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -5563,6 +5563,18 @@
     {
      "date": "2026-12-30",
      "text": "衛福部表示經清查，部內及所屬機關目前未受MyData事件波及，將持續強化資安防護並維持醫療服務不中斷；數發部晚間另說明，因需多方研判外洩範圍並與資料保有機關比對、確定通知方式，公告花費較長時間。"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "內政部次長董建宏表示，依目前上網查詢結果，受影響較多者多為公務同仁，內政部優先清查部內同仁並積極協助，一般民眾則由各地戶政事務所協助處理。"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "行政院長卓榮泰在院會指示，請內政部協助數發部以最安全方式個別通知受影響戶，而非僅公告供民眾自行查詢，並要求全面檢討MyData功能與安全性、落實零信任與個資最小化。內政部表示目前查詢者中受影響較多者多為公務同仁，將協助處理並請各地戶政事務所協助一般民眾。"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "行政院長卓榮泰指示應個別通知當事人；數發部長林宜敬表示數發部會負責、若有做錯依法賠償，並將與內政部合作寄發紙本通知信給當事人，也說明延至12月29日公布是為先阻斷攻擊、修補漏洞並確認修補不會產生新漏洞。"
     }
    ],
    "id": 255,
@@ -5594,6 +5606,30 @@
     {
      "name": "太報 TaiSounds",
      "url": "https://www.taisounds.com/news/content/76/318195"
+    },
+    {
+     "name": "自由時報",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688638"
+    },
+    {
+     "name": "ETtoday新聞雲",
+     "url": "https://www.ettoday.net/news/20261231/3297731.htm"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/politics/4073215"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612310126.aspx"
+    },
+    {
+     "name": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/588473"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612310160.aspx"
     }
    ],
    "status": "confirmed",
@@ -5638,7 +5674,34 @@
    "stock_code": "5703",
    "summary": "亞都麗緻代子公司麗緻管理顧問股份有限公司發布重訊，公告疑似會員個資外洩事件：事實發生日為12月30日，子公司委外廠商之會員管理系統發生疑似會員個資外洩，基於從嚴原則發布重訊。子公司於12月30日17時25分接獲委外廠商反映會員網站發生資安事件，目前配合廠商進行緊急處置及查核，並責成廠商立即修補改善；公司稱截至目前對財務及業務並無重大影響，事件原因與影響範圍仍待釐清。",
    "vendor": "子公司委外廠商（會員管理系統）"
+  },
+  {
+   "date": "2026-12-31",
+   "followups": [],
+   "id": 258,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": true,
+   "org": "旺旺保",
+   "sources": [
+    {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=152816&SPOKE_DATE=20261231&COMPANY_ID=2816"
+    },
+    {
+     "name": "MoneyDJ（MOPS 重訊轉載）",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=96d95b54-3be1-4457-8258-29a6b2158146"
+    },
+    {
+     "name": "玉山證券（重訊轉載）",
+     "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7b96D95B54-3BE1-4457-8258-29A6B2158146%7d"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": "2816",
+   "summary": "旺旺保發布重訊公告資訊安全事件及處理情形：事實發生日為12月31日，公司發現部分資訊系統有異常存取／網路攻擊情形，立即啟動資安防護措施，已成功阻斷攻擊，同時進行資安鑑識與通報主管機關。公司表示截至目前對財務或業務並無重大影響，並將持續檢視升級資安防護措施、強化網路與資訊基礎架構管控；是否涉及資料外洩，重訊未說明。",
+   "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-30T14:52:07.124969Z"
+ "lastCheckedAt": "2026-12-31T11:19:31.120062Z"
 }
