@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-31T11:19:31.120062Z",
+ "dataUpdatedAt": "2026-12-31T11:34:13.992494Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -2272,8 +2272,36 @@
    "vendor": null
   },
   {
-   "date": "2026-10-16",
+   "date": "2026-10-15",
    "followups": [],
+   "id": 272,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "ACCESS AP TAIWAN（CROS）",
+   "sources": [
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/world/4037044"
+    },
+    {
+     "name": "動區動趨",
+     "url": "https://www.blocktempo.com/japan-access-taiwan-subsidiary-cros-ecommerce-breach-customer-credit-card/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "台灣子公司跨境電商支援服務CROS遭未授權存取，155,280筆顧客ID、231,998筆訂單ID相關個資外洩，信用卡資料去重後涉及1,305個帳戶（4個含安全碼）；影響台港澳新。",
+   "vendor": null
+  },
+  {
+   "date": "2026-10-16",
+   "followups": [
+    {
+     "date": "2026-12-03",
+     "text": "媒體報導暗網出現「台灣購物訂單合集」聲稱逾170萬筆、約80個品牌並開價販售，未證實是否為91APP事件同一批資料。"
+    }
+   ],
    "id": 97,
    "impact_people": 4798255,
    "industry": "資訊／電信",
@@ -2287,6 +2315,14 @@
     {
      "name": "今周刊",
      "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/"
+    },
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/amp/story/7320/9918590"
+    },
+    {
+     "name": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/living/583787"
     }
    ],
    "status": "confirmed",
@@ -2490,6 +2526,49 @@
    "vendor": "91APP"
   },
   {
+   "date": "2026-10-24",
+   "followups": [
+    {
+     "date": "2026-11-05",
+     "text": "BRAND OFF台灣發布後續公告說明事件處理情形。"
+    }
+   ],
+   "id": 274,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "名流國際名品（BRAND OFF 台灣）",
+   "sources": [
+    {
+     "name": "BRAND OFF 台灣官方公告",
+     "url": "https://www.brandoff.tw/10161023-2/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "集團外部EC集中管理系統遭未經授權存取，集團整體外洩473筆訂單資訊，台灣門市涉及Yahoo!奇摩超級商城／拍賣13筆等，不含信用卡資料。",
+   "vendor": null
+  },
+  {
+   "date": "2026-10-26",
+   "followups": [],
+   "id": 273,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "台灣漫讀（BOOK☆WALKER）",
+   "sources": [
+    {
+     "name": "4Gamers",
+     "url": "https://www.4gamers.com.tw/news/detail/82867/taiwan-book-walker-announces-it-was-hacked"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "10月24日發現伺服器遭第三方未經授權存取，會員Email、交易紀錄及少數電話號碼已遭竊取；已隔離修補並通報數位發展部。",
+   "vendor": null
+  },
+  {
    "date": "2026-10-27",
    "followups": [],
    "id": 102,
@@ -2568,6 +2647,30 @@
    "stock_code": "4554",
    "summary": "部分區域網路儲存設備遭受勒索病毒攻擊，已斷網隔離，初步評估對營運無重大影響。",
    "vendor": null
+  },
+  {
+   "date": "2026-10-28",
+   "followups": [
+    {
+     "date": "2026-10-29",
+     "text": "ETtoday後續報導中選會財產申報系統身分證字號暴露事件調查進展。"
+    }
+   ],
+   "id": 275,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "中央選舉委員會",
+   "sources": [
+    {
+     "name": "ETtoday",
+     "url": "https://www.ettoday.net/news/20261028/3262489.htm"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "公職候選人財產申報系統將1,573名候選人身分證字號載入非公開查詢檔案，暴露約11天，資安署介入調查，32個IP曾進入並可能下載。承辦建置的委外廠商宏碁資訊端已另收錄（2026-10-29），為同一事件兩端。",
+   "vendor": "宏碁資訊"
   },
   {
    "date": "2026-10-29",
@@ -2893,6 +2996,25 @@
    "stock_code": "2727",
    "summary": "子公司萬鮮委外購物網站服務廠商發現異常資料存取並已阻擋，實際受影響資料範圍待廠商調查。",
    "vendor": "委外購物平台（未具名）"
+  },
+  {
+   "date": "2026-11-04",
+   "followups": [],
+   "id": 263,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "臺北市消防局",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180304"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": null,
+   "summary": "Acronis揭露AI攻擊系統BossAI入侵臺北市消防局緊急病患照護記錄平台，並存取119派遣系統7個行政區案件記錄；無官方證實，與11月16日內政部消防署及桃園市消防局案是否同一攻擊者未確認。",
+   "vendor": null
   },
   {
    "date": "2026-11-05",
@@ -3283,6 +3405,25 @@
    "vendor": null
   },
   {
+   "date": "2026-11-09",
+   "followups": [],
+   "id": 264,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": false,
+   "org": "力晶創新投控",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202611090100.aspx"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "股東收到載有姓名、身分證字號、住址及精確持股數的購股信函，公司稱從未提供股東名簿，協助股東提告釐清個資來源；未證實公司系統遭入侵。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-10",
    "followups": [],
    "id": 169,
@@ -3435,6 +3576,25 @@
    "vendor": null
   },
   {
+   "date": "2026-11-11",
+   "followups": [],
+   "id": 265,
+   "impact_people": null,
+   "industry": "教育",
+   "is_mops": false,
+   "org": "大葉大學",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202611110331.aspx"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "義大利學校炸彈恐嚇信發信網域指向大葉大學，校方查核發現一名畢業校友信箱大量寄信、疑遭盜用，已停權調查；未證實校方系統或個資外洩。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-12",
    "followups": [],
    "id": 175,
@@ -3455,7 +3615,12 @@
   },
   {
    "date": "2026-11-12",
-   "followups": [],
+   "followups": [
+    {
+     "date": "2026-11-13",
+     "text": "鑑識確認員工個資及部分營業資料已外洩。"
+    }
+   ],
    "id": 176,
    "impact_people": null,
    "industry": "交通／觀光餐旅",
@@ -3465,9 +3630,13 @@
     {
      "name": "MOPS 重訊",
      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=181955&SPOKE_DATE=20261112&COMPANY_ID=2607"
+    },
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180681"
     }
    ],
-   "status": "investigating",
+   "status": "confirmed",
    "stock_code": "2607",
    "summary": "重要子公司長榮物流部分資訊系統遭受駭客攻擊，已啟動防禦復原，系統正常使用中。",
    "vendor": null
@@ -3587,6 +3756,25 @@
    "vendor": null
   },
   {
+   "date": "2026-11-13",
+   "followups": [],
+   "id": 266,
+   "impact_people": null,
+   "industry": "政府／公部門",
+   "is_mops": false,
+   "org": "國家資通安全研究院",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180499"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": null,
+   "summary": "駭客組織UNC6783聲稱入侵國家資通安全研究院、竊得102GB內部文件並釋出樣本；資安院回應相關事件2025年7月已通報、樣本不足以認定源頭為資安院，事件本身可能為舊案。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-16",
    "followups": [],
    "id": 181,
@@ -3642,6 +3830,25 @@
    "stock_code": null,
    "summary": "駭客自4月起以AI代理入侵救災救護派遣系統，竊取報案時間、地點、案類等資料轉賣殯葬業者，檢調公布破獲。",
    "vendor": null
+  },
+  {
+   "date": "2026-11-16",
+   "followups": [],
+   "id": 267,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "匯豐臺灣",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180588"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "Optimizely供應鏈攻擊在178個組織網站植入惡意JavaScript，含匯豐臺灣官網www.hsbc.com.tw，可竊信用卡資料與竄改錢包地址；實際外傳量不明，Optimizely11月17日稱已修補。",
+   "vendor": "Optimizely"
   },
   {
    "date": "2026-11-17",
@@ -3740,6 +3947,25 @@
    "status": "confirmed",
    "stock_code": null,
    "summary": "異常自動化存取致部分商家訂單資訊遭未經授權存取，涉及姓名、電話、電郵、地址及交易金額。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-17",
+   "followups": [],
+   "id": 268,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "KKday",
+   "sources": [
+    {
+     "name": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261118701964-431401"
+    }
+   ],
+   "status": "no_leak",
+   "stock_code": null,
+   "summary": "聯盟行銷「KKpartners夥伴百科」可公開瀏覽成交量、客單價、毛利率等數據，KKday致歉下架，稱非實際營運數據、無會員個資外流。",
    "vendor": null
   },
   {
@@ -3843,7 +4069,12 @@
   },
   {
    "date": "2026-11-19",
-   "followups": [],
+   "followups": [
+    {
+     "date": "2026-11-27",
+     "text": "全國電子再發會員通知，稱合作廠商系統遭攻擊、部分顧客資料外洩，與先前假訂單釣魚郵件關係待釐清。"
+    }
+   ],
    "id": 233,
    "impact_people": null,
    "industry": "零售／電商",
@@ -3857,6 +4088,10 @@
     {
      "name": "iThome資安週報",
      "url": "https://www.ithome.com.tw/news/180681"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4057243"
     }
    ],
    "status": "investigating",
@@ -3881,6 +4116,44 @@
    "status": "investigating",
    "stock_code": null,
    "summary": "接獲資安通報後緊急下線，清查受影響主機與入侵途徑、更換金鑰重建服務，未公布個資外洩範圍。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-19",
+   "followups": [],
+   "id": 269,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "鳳凰旅遊",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/ahel/202611190347.aspx"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "11月16日資訊系統遭駭客攻擊，部分訂單資料（姓名、電話、Email、地址、行程）疑遭未經授權存取，已出現冒名詐騙；未發現信用卡、護照、身分證字號外洩，已通報並報警。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-19",
+   "followups": [],
+   "id": 270,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "台灣糖業公司（健康易購網）",
+   "sources": [
+    {
+     "name": "經濟部（台糖聲明）",
+     "url": "https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=124613"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "台糖健康易購網疑似遭駭客入侵，部分會員帳號及電子信箱遭取得並寄送假「定期購」訂單詐騙信；系統資安檢測中。",
    "vendor": null
   },
   {
@@ -3996,6 +4269,25 @@
    "stock_code": null,
    "summary": "消費者反映冒名訂單及扣款詐騙信，業者研判資料庫可能遭攻擊致個資外洩，已停線上商城通報報案。",
    "vendor": null
+  },
+  {
+   "date": "2026-11-24",
+   "followups": [],
+   "id": 271,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "葡眾企業",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180795"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "葡萄王重訊：子公司葡眾企業接獲委外廠商統一資訊通知，經加密的會員資料遭未經授權異常存取，影響範圍尚無法確認。與11月30日葡眾BPM系統遭攻擊為不同事件。",
+   "vendor": "統一資訊"
   },
   {
    "date": "2026-11-25",
@@ -4163,7 +4455,12 @@
   },
   {
    "date": "2026-11-30",
-   "followups": [],
+   "followups": [
+    {
+     "date": "2026-12-17",
+     "text": "金管會說明電子保單下載專區程式設計瑕疵、546人電子保單遭下載，全面改善預計2027年2月底前完成。"
+    }
+   ],
    "id": 13,
    "impact_people": null,
    "industry": "金融",
@@ -4175,8 +4472,16 @@
      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=214439&SPOKE_DATE=20261130&COMPANY_ID=2887"
     },
     {
+     "name": "MOPS 重訊",
+     "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=true&TYPEK=sii&year=115&month=11&co_id=2887&spoke_date=20261130&spoke_time=214439&seq_no=5&step=2&off=1"
+    },
+    {
      "name": "iThome",
      "url": "https://www.ithome.com.tw/news/181026"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612170337.aspx"
     }
    ],
    "status": "confirmed",
@@ -4365,7 +4670,16 @@
   },
   {
    "date": "2026-12-06",
-   "followups": [],
+   "followups": [
+    {
+     "date": "2026-12-08",
+     "text": "金管會公布台灣人壽遭後門程式入侵、外洩545,329筆資料。"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "鑑識確認入侵點為PDF產製功能漏洞，已停用並通知客戶。"
+    }
+   ],
    "id": 196,
    "impact_people": null,
    "industry": "金融",
@@ -4375,11 +4689,61 @@
     {
      "name": "MOPS 重訊",
      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=134950&SPOKE_DATE=20261206&COMPANY_ID=2891"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080295.aspx"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612170337.aspx"
     }
    ],
-   "status": "investigating",
+   "status": "confirmed",
    "stock_code": "2891",
    "summary": "代子公司台灣人壽公告行動投保建議書系統遭未經授權查詢，已啟動防禦、鑑識與通報。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 261,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "遠雄人壽",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080315.aspx"
+    },
+    {
+     "name": "自由財經",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5667067"
+    }
+   ],
+   "status": "no_leak",
+   "stock_code": null,
+   "summary": "金管會12月8日例行記者會公開：遠雄人壽網路投保專區11月合計2,644個客戶帳戶遭撞庫嘗試登錄，皆未成功，無個資外洩。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 262,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "台灣人壽",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080315.aspx"
+    }
+   ],
+   "status": "no_leak",
+   "stock_code": null,
+   "summary": "金管會12月8日例行記者會公開：台灣人壽網路會員專區10月遭撞庫，133個帳戶被攻擊、29個登錄成功但未交易，金管會稱無個資外洩，公司已聯繫客戶變更密碼。與12月6日台灣人壽行動投保建議書系統遭未經授權查詢（中信金重訊）為不同事件。",
    "vendor": null
   },
   {
@@ -5701,7 +6065,38 @@
    "stock_code": "2816",
    "summary": "旺旺保發布重訊公告資訊安全事件及處理情形：事實發生日為12月31日，公司發現部分資訊系統有異常存取／網路攻擊情形，立即啟動資安防護措施，已成功阻斷攻擊，同時進行資安鑑識與通報主管機關。公司表示截至目前對財務或業務並無重大影響，並將持續檢視升級資安防護措施、強化網路與資訊基礎架構管控；是否涉及資料外洩，重訊未說明。",
    "vendor": null
+  },
+  {
+   "date": "2026-12-31",
+   "followups": [],
+   "id": 259,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "泰安產物保險",
+   "sources": [
+    {
+     "name": "ETtoday財經雲",
+     "url": "https://finance.ettoday.net/news/3297844"
+    },
+    {
+     "name": "東森財經新聞",
+     "url": "https://fnc.ebc.net.tw/fncnews/headline/225664"
+    },
+    {
+     "name": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/finance/20261231/BEC28BE1BCB38A205F9B789014097487"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4073333"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "泰安產物保險公告官網會員資料系統遭遇異常攻擊，經查證部分會員個人資料遭未經授權查詢，涉及姓名、身分證字號、出生年月日、電子郵件、聯絡地址及電話等6類個資，未涉及信用卡及付款資料、不影響金流交易安全；公司12月31日凌晨寄出會員防詐騙提醒電子郵件。公司已啟動資安防禦及盤查、成功阻斷異常存取，委請專業資安團隊調查及安全檢查，並依規定通報主管機關，後續加強受影響會員異常活動監控；受影響會員人數未揭露。",
+   "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-31T11:19:31.120062Z"
+ "lastCheckedAt": "2026-12-31T11:34:13.992494Z"
 }
