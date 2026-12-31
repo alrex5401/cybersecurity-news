@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-31T13:54:32.076515Z",
+ "dataUpdatedAt": "2026-12-31T15:01:14.389985Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -2272,6 +2272,29 @@
    "vendor": null
   },
   {
+   "date": "2026-10-14",
+   "followups": [],
+   "id": 304,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "你滋美得",
+   "sources": [
+    {
+     "name": "你滋美得 Facebook",
+     "url": "https://www.facebook.com/nutrimate.com.tw/posts/pfbid0hcrs8tpQ5Pm4EAXe2ScwQUihjH6Wf9uuwiEM5XfKs1SNyTzzDhjQbVumYCSFe9rbl"
+    },
+    {
+     "name": "PChome 新聞",
+     "url": "https://news.m.pchome.com.tw/society/winnews/20261017/index-79224428813098346002.html"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP Commerce Cloud訂單資料庫10月3日遭自動化攻擊波及品牌，10月14日發防詐提醒、10月15日公布假訂單通知範例。",
+   "vendor": "91APP"
+  },
+  {
    "date": "2026-10-15",
    "followups": [],
    "id": 272,
@@ -2331,6 +2354,29 @@
    "vendor": ""
   },
   {
+   "date": "2026-10-16",
+   "followups": [],
+   "id": 305,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "媽媽好",
+   "sources": [
+    {
+     "name": "媽媽好 Facebook",
+     "url": "https://www.facebook.com/mamahow168/posts/pfbid02F7QBQz3Ejdd4KEZuQy4bGcVfQ3RpHYf9VuqT9LF6C9G4Lwhjw5dbqhoDY7dv6CwFl"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4037900"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，10月16日發防詐公告，警告冒名回購／定期購／扣款詐騙信。",
+   "vendor": "91APP"
+  },
+  {
    "date": "2026-10-17",
    "followups": [],
    "id": 92,
@@ -2348,6 +2394,167 @@
    "stock_code": "",
    "summary": "雲端部署平台再度遭駭，攻擊者取得平台資料庫存取權，逾 321 萬筆環境變數遭讀取，創辦人宣布年底停止營運。",
    "vendor": ""
+  },
+  {
+   "date": "2026-10-17",
+   "followups": [],
+   "id": 306,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "快車肉乾",
+   "sources": [
+    {
+     "name": "快車肉乾 Facebook",
+     "url": "https://www.facebook.com/kuaiche/posts/pfbid02ZeMdEKB6MeTPSUbx69w1kL1poKLbvpMd18nm51wZk9eiELSmGJtPv69PqavNJE4ql"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4037900"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，10月17日發防詐聲明並揭露假LINE帳號，三個月內訂購客戶可能受影響。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-17",
+   "followups": [],
+   "id": 307,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "布朗博士",
+   "sources": [
+    {
+     "name": "布朗博士 Instagram",
+     "url": "https://www.instagram.com/p/DemDTZ4g-W1/"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4037900"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，10月17日發會員資訊安全防詐公告，警告重複訂閱／自動續訂假訂單詐騙信。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-17",
+   "followups": [],
+   "id": 308,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "2nd STREET TAIWAN",
+   "sources": [
+    {
+     "name": "2nd STREET TAIWAN 官方公告",
+     "url": "https://store.2ndstreet.com.tw/page/safe20261016"
+    },
+    {
+     "name": "PChome 新聞",
+     "url": "https://news.m.pchome.com.tw/society/winnews/20261017/index-79224428813098346002.html"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，公告自10月12日下午起接獲含姓名、電話、地址、訂單資訊的冒名詐騙郵件反映，與91APP釐清影響。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-17",
+   "followups": [],
+   "id": 309,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "熊老闆 BEARBOSS",
+   "sources": [
+    {
+     "name": "熊老闆官網公告",
+     "url": "https://www.bearboss.com/Article/Detail/111553"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，官網公告其91APP訂單資料在最大可能遭存取範圍內，含姓名、電話、地址、email、訂單紀錄。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-18",
+   "followups": [],
+   "id": 310,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "摩曼頓",
+   "sources": [
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4037900"
+    },
+    {
+     "name": "摩曼頓 Facebook",
+     "url": "https://www.facebook.com/Momentum.TW/posts/pfbid02obHcQpmUTfzd9PSuYb4qR5dJiA7bSEGcyLhrgp71nBBy9LNdSQZDDgFXuywn2AdFl"
+    },
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/179872"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP Commerce Cloud遭惡意攻擊波及品牌，10月20日官方聲明部分會員資料可能外洩。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-18",
+   "followups": [],
+   "id": 311,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "聯夏食品",
+   "sources": [
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4037900"
+    },
+    {
+     "name": "聯夏食品 Instagram",
+     "url": "https://www.instagram.com/p/Deq73zXAV9j/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "電商服務商91APP遭資安攻擊波及品牌，10月19日官方公告冒名定期購詐騙。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-18",
+   "followups": [],
+   "id": 321,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "CAFE!N",
+   "sources": [
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4037900"
+    },
+    {
+     "name": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261025700009-430303"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體點名為91APP訂單資料庫遭攻擊受影響品牌，民眾收到冒名定期購詐騙信，品牌未公開確認。",
+   "vendor": "91APP"
   },
   {
    "date": "2026-10-19",
@@ -2370,6 +2577,193 @@
    "status": "confirmed",
    "stock_code": "2916",
    "summary": "委外服務平台資料庫遭自動化攻擊、部分資訊遭非法擷取，消費者反映疑似個資外洩，官網防詐公告指向 91APP 電商系統。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 314,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "ELEMIS（台灣）",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    },
+    {
+     "name": "ELEMIS 台灣官網聲明",
+     "url": "https://www.elemis.com.tw/Article/Detail/112804"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "官網聲明合作系統商91APP Commerce Cloud資料庫遭自動化攻擊、部分資訊遭非法擷取。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 316,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "尖端媒體集團／尖端出版",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    },
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/179872"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "寄信通知官網91APP系統遭攻擊、部分資料遭非法擷取，已有會員收到冒名詐騙郵件。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 317,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "adidas（台灣）",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    },
+    {
+     "name": "NOWnews",
+     "url": "https://www.nownews.com/news/6887741"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，媒體點名官網／App訂單資料可能外洩、消費者收到冒名定期購詐騙。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 323,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "ASICS（台灣）",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體名單列為91APP訂單資料庫遭攻擊波及品牌（已發防詐公告或有消費者反映詐騙信，未逐家區分），品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 324,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "Columbia（台灣）",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體名單列為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 325,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "PAUL & JOE（台灣）",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體名單列為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 326,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "康軒親子網",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體名單列為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-19",
+   "followups": [],
+   "id": 327,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "相信音樂",
+   "sources": [
+    {
+     "name": "遠見",
+     "url": "https://www.gvm.com.tw/article/133880"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體名單列為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-20",
+   "followups": [],
+   "id": 322,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "聯華食品",
+   "sources": [
+    {
+     "name": "鏡新聞",
+     "url": "https://www.mnews.tw/story/amp/mm-20261020-177fin-210730"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體列為91APP客戶群並報導已出現冒用其名義詐騙信，品牌未公開確認；與聯夏食品為不同業者。",
    "vendor": "91APP"
   },
   {
@@ -2417,6 +2811,29 @@
    "stock_code": "6242",
    "summary": "接獲消費者反映委外廠商管理購物平台疑似遭第三方不當取得資料並寄送郵件，已啟動應變調查。",
    "vendor": "委外購物平台（未具名）"
+  },
+  {
+   "date": "2026-10-21",
+   "followups": [],
+   "id": 312,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "OB嚴選",
+   "sources": [
+    {
+     "name": "OB嚴選 Facebook",
+     "url": "https://www.facebook.com/OBcloudgirl/posts/pfbid0298sypZk3u4G2P96rV1kTLzTyhQgaLnBaHawATpnq4j6dY4w6iUSHhMfqd9zmHEhcl"
+    },
+    {
+     "name": "OB嚴選 Facebook",
+     "url": "https://www.facebook.com/OBdesign.tw/posts/pfbid022Cm5wLwANGJEvXAYcyrvkYU41pXXVBrtXRLQzhTNYfyGxdRRir7N3RJbJL4TSn97l"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "10月21日聲明確認官網系統廠商91APP遭網路攻擊、部分資料疑遭非法存取；其10月2日已發反詐公告稱10月1日起接獲冒名詐騙信，早於91APP公布的10月3日攻擊日。",
+   "vendor": "91APP"
   },
   {
    "date": "2026-10-22",
@@ -2548,6 +2965,25 @@
    "stock_code": null,
    "summary": "集團外部EC集中管理系統遭未經授權存取，集團整體外洩473筆訂單資訊，台灣門市涉及Yahoo!奇摩超級商城／拍賣13筆等，不含信用卡資料。",
    "vendor": null
+  },
+  {
+   "date": "2026-10-24",
+   "followups": [],
+   "id": 313,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "胡思二手書店",
+   "sources": [
+    {
+     "name": "胡思二手書店官網說明",
+     "url": "https://www.whose-books.com/page/004"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "官網資安說明稱接獲91APP通知Commerce Cloud遭自動化攻擊、顧客訂單資料遭擷取。",
+   "vendor": "91APP"
   },
   {
    "date": "2026-10-26",
@@ -2822,6 +3258,171 @@
    "vendor": "Mailgun"
   },
   {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 315,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "康是美",
+   "sources": [
+    {
+     "name": "自由財經",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5630927"
+    },
+    {
+     "name": "CTWANT",
+     "url": "https://www.ctwant.com/amp/article/504467/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "證實委外廠商91APP系統遭攻擊致個資外洩，2025年4月4日至2026年10月14日App訂單資料可能外洩。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 318,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "寶雅",
+   "sources": [
+    {
+     "name": "CTWANT",
+     "url": "https://www.ctwant.com/amp/article/504467/"
+    },
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/amp/story/7238/9869990"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，媒體點名線上訂單個資可能外洩，暗網兜售訂單資料聲稱未證實。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 319,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "PUMA（台灣）",
+   "sources": [
+    {
+     "name": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，媒體點名線上訂單資料可能外洩。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 320,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "UNDER ARMOUR（台灣）",
+   "sources": [
+    {
+     "name": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "91APP訂單資料庫遭攻擊波及品牌，媒體點名線上訂單資料可能外洩。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 328,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "3M（台灣）",
+   "sources": [
+    {
+     "name": "CTWANT",
+     "url": "https://www.ctwant.com/amp/article/504467/"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體點名為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 329,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "The North Face（台灣）",
+   "sources": [
+    {
+     "name": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體彙整列為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
+   "date": "2026-10-30",
+   "followups": [],
+   "id": 330,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "Timberland（台灣）",
+   "sources": [
+    {
+     "name": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體彙整列為91APP訂單資料庫遭攻擊波及品牌，品牌未公開確認。",
+   "vendor": "91APP"
+  },
+  {
    "date": "2026-11-02",
    "followups": [],
    "id": 117,
@@ -2885,6 +3486,29 @@
    "stock_code": null,
    "summary": "開店平台凌晨遭外部惡意攻擊，多家品牌部分訂單資料可能遭未經授權取得，未涉及完整信用卡號與登入密碼。",
    "vendor": null
+  },
+  {
+   "date": "2026-11-02",
+   "followups": [],
+   "id": 331,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "日藥本舖",
+   "sources": [
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4044825"
+    },
+    {
+     "name": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "媒體列入91APP訂單資料庫遭攻擊已證實受波及名單，查不到品牌自家公告。",
+   "vendor": "91APP"
   },
   {
    "date": "2026-11-03",
@@ -3737,6 +4361,56 @@
    "vendor": null
   },
   {
+   "date": "2026-11-12",
+   "followups": [],
+   "id": 276,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "華南銀行",
+   "sources": [
+    {
+     "name": "經理人",
+     "url": "https://www.managertoday.com.tw/articles/view/73381"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月12日證實客戶帳戶遭不明轉帳（首揭1名、2筆、10萬元），為假短劇App惡意程式遠端操控客戶手機盜轉之一環，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-12",
+   "followups": [],
+   "id": 277,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "台北富邦銀行",
+   "sources": [
+    {
+     "name": "經理人",
+     "url": "https://www.managertoday.com.tw/articles/view/73381"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4052977"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月12日證實客戶帳戶遭不明轉帳（首揭1名、2筆、2萬元），為假短劇App惡意程式遠端操控客戶手機盜轉之一環，銀行系統未遭入侵；另有客戶11月17日凌晨遭轉17筆約23萬元。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-13",
    "followups": [],
    "id": 229,
@@ -3773,6 +4447,29 @@
    "stock_code": null,
    "summary": "駭客組織UNC6783聲稱入侵國家資通安全研究院、竊得102GB內部文件並釋出樣本；資安院回應相關事件2025年7月已通報、樣本不足以認定源頭為資安院，事件本身可能為舊案。",
    "vendor": null
+  },
+  {
+   "date": "2026-11-13",
+   "followups": [],
+   "id": 297,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "Relove",
+   "sources": [
+    {
+     "name": "Relove官網",
+     "url": "https://www.foreverrelove.com.tw/pages/customer-support-notice"
+    },
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180755"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "合作訂單出貨管理系統商立富康異常存取，部分訂單聯絡資料（姓名、電話、地址、電郵）可能遭未經授權讀取，官網金流未受影響。",
+   "vendor": "立富康LifeCOM"
   },
   {
    "date": "2026-11-16",
@@ -4157,6 +4854,113 @@
    "vendor": null
   },
   {
+   "date": "2026-11-19",
+   "followups": [],
+   "id": 278,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "中國信託銀行",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/121591/9917086?from=udn-ch1_breaknews-1-0-news"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月19日公布首批4家銀行客戶遭盜轉之一，客戶下載假短劇App致手機遭惡意程式遠端操控轉出存款，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-19",
+   "followups": [],
+   "id": 279,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "玉山銀行",
+   "sources": [
+    {
+     "name": "聯合新聞網",
+     "url": "https://udn.com/news/story/121591/9917086?from=udn-ch1_breaknews-1-0-news"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月19日公布首批4家銀行客戶遭盜轉之一，客戶下載假短劇App致手機遭惡意程式遠端操控轉出存款，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-20",
+   "followups": [],
+   "id": 291,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "Funte",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180721"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "接獲Shopline通知列入受影響名單，官網及直營門市訂單顧客個資與訂單資訊可能受影響，不含卡號、金融帳號、密碼。",
+   "vendor": "Shopline商線科技"
+  },
+  {
+   "date": "2026-11-20",
+   "followups": [],
+   "id": 292,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "Simon",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180721"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "發布防詐公告，確認列入Shopline出貨資訊疑遭未授權存取事件受影響名單，訂單範圍與欄位待確認。",
+   "vendor": "Shopline商線科技"
+  },
+  {
+   "date": "2026-11-20",
+   "followups": [],
+   "id": 293,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "水宅研居",
+   "sources": [
+    {
+     "name": "水宅研居官網",
+     "url": "https://bthoustudio.com.tw/post/BVshop%E5%B9%B3%E5%8F%B0%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E5%8F%8A%E9%98%B2%E8%AD%B7%E6%8E%AA%E6%96%BD%E8%AA%AA%E6%98%8E"
+    },
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180724"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "接獲BVShop通知部分商家訂單資訊遭未授權存取，官網發布防詐提醒，未指明自身訂單是否受影響。",
+   "vendor": "BVShop架值資訊科技"
+  },
+  {
    "date": "2026-11-21",
    "followups": [],
    "id": 188,
@@ -4233,6 +5037,63 @@
    "vendor": null
   },
   {
+   "date": "2026-11-23",
+   "followups": [],
+   "id": 294,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "香菇姐姐（裕如堂）",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180724"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "接獲BVShop通知後發布顧客資訊安全／防詐公告，轉知平台事件部分商家訂單資料遭未授權存取。",
+   "vendor": "BVShop架值資訊科技"
+  },
+  {
+   "date": "2026-11-23",
+   "followups": [],
+   "id": 295,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "禾樂食品（鱘龍魚專家）",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180724"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "發布防詐公告轉知BVShop平台事件部分商家訂單資料遭未授權存取。",
+   "vendor": "BVShop架值資訊科技"
+  },
+  {
+   "date": "2026-11-23",
+   "followups": [],
+   "id": 296,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "甲鄉坊（Yearn Nail ART）",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180724"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "發布防詐公告轉知BVShop平台事件部分商家訂單資料遭未授權存取。",
+   "vendor": "BVShop架值資訊科技"
+  },
+  {
    "date": "2026-11-24",
    "followups": [],
    "id": 237,
@@ -4288,6 +5149,48 @@
    "stock_code": null,
    "summary": "葡萄王重訊：子公司葡眾企業接獲委外廠商統一資訊通知，經加密的會員資料遭未經授權異常存取，影響範圍尚無法確認。與11月30日葡眾BPM系統遭攻擊為不同事件。",
    "vendor": "統一資訊"
+  },
+  {
+   "date": "2026-11-24",
+   "followups": [],
+   "id": 289,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "香帥蛋糕",
+   "sources": [
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180833"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "官網公告電子發票資料遭未經授權存取，公開PayNow商家說明信；發票資料含姓名、地址、電郵、手機、載具與明細，不含金流資料。",
+   "vendor": "PayNow立吉富線上金流"
+  },
+  {
+   "date": "2026-11-24",
+   "followups": [],
+   "id": 290,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "一事製菓",
+   "sources": [
+    {
+     "name": "一事製菓官網",
+     "url": "https://hitotsutart.waca.tw/page/13527"
+    },
+    {
+     "name": "iThome",
+     "url": "https://www.ithome.com.tw/news/180833"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "11月22日起顧客收到含真實訂單資訊的冒名詐騙信，經WACA確認源自PayNow API異常存取，官網設資安事件專區。",
+   "vendor": "PayNow立吉富線上金流"
   },
   {
    "date": "2026-11-25",
@@ -4351,6 +5254,98 @@
    "vendor": null
   },
   {
+   "date": "2026-11-26",
+   "followups": [],
+   "id": 280,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "合作金庫銀行",
+   "sources": [
+    {
+     "name": "鏡新聞",
+     "url": "https://v3.mnews.tw/story/mm-20261201-178fin-184257"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月26日公布通報盜轉銀行增至8家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-26",
+   "followups": [],
+   "id": 281,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "彰化銀行",
+   "sources": [
+    {
+     "name": "鏡新聞",
+     "url": "https://v3.mnews.tw/story/mm-20261201-178fin-184257"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月26日公布通報盜轉銀行增至8家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-26",
+   "followups": [],
+   "id": 282,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "台新銀行",
+   "sources": [
+    {
+     "name": "鏡新聞",
+     "url": "https://v3.mnews.tw/story/mm-20261201-178fin-184257"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月26日公布通報盜轉銀行增至8家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-11-26",
+   "followups": [],
+   "id": 283,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "第一銀行",
+   "sources": [
+    {
+     "name": "鏡新聞",
+     "url": "https://v3.mnews.tw/story/mm-20261201-178fin-184257"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會11月26日公布通報盜轉銀行增至8家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
    "date": "2026-11-27",
    "followups": [],
    "id": 16,
@@ -4410,6 +5405,25 @@
    "stock_code": null,
    "summary": "校外駭客竊取e學苑帳號入侵系統並持續攻擊校內核心系統，校方阻絕校外連線。",
    "vendor": null
+  },
+  {
+   "date": "2026-11-27",
+   "followups": [],
+   "id": 298,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "樂家康",
+   "sources": [
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4057243"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "與萬家福同一事件、同一封會員通知信：委外廠商網購系統遭攻擊，部分會員及訂單資料可能遭不當擷取，未發現信用卡等金融資料外洩。",
+   "vendor": "委外廠商（未具名）"
   },
   {
    "date": "2026-11-28",
@@ -4589,6 +5603,33 @@
    "vendor": null
   },
   {
+   "date": "2026-12-01",
+   "followups": [],
+   "id": 284,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "樂天國際商業銀行",
+   "sources": [
+    {
+     "name": "Newtalk",
+     "url": "https://newtalk.tw/news/view/2026-12-02/1074872"
+    },
+    {
+     "name": "經濟日報",
+     "url": "https://money.udn.com/money/story/122376/9914184"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會12月1日公布通報盜轉銀行增至9家時新增（首家純網銀），客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
    "date": "2026-12-02",
    "followups": [],
    "id": 11,
@@ -4747,6 +5788,114 @@
    "vendor": null
   },
   {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 285,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "台中銀行",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080315.aspx"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4052977"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會12月8日公布通報盜轉銀行增至13家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 286,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "國泰世華銀行",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080315.aspx"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4052977"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會12月8日公布通報盜轉銀行增至13家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。與12月20日境外IP異常登入嘗試為不同事件。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 287,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "陽信銀行",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080315.aspx"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4052977"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會12月8日公布通報盜轉銀行增至13家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 288,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "安泰銀行",
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612080315.aspx"
+    },
+    {
+     "name": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/money/4052977"
+    },
+    {
+     "name": "台灣事實查核中心",
+     "url": "https://tfc-taiwan.org.tw/fact-check-reports/13-banks-deposit-theft-transfer-victims-downloaded-malware-clicked-ads/"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "金管會12月8日公布通報盜轉銀行增至13家時新增，客戶手機遭假短劇App木馬遠端操控盜轉，銀行系統未遭入侵。",
+   "vendor": null
+  },
+  {
    "date": "2026-12-09",
    "followups": [],
    "id": 197,
@@ -4764,6 +5913,25 @@
    "stock_code": "9943",
    "summary": "例行維護期間偵測到部分內部資訊系統遭駭客入侵，已阻斷隔離全面清查，門市營運與收銀系統正常。",
    "vendor": null
+  },
+  {
+   "date": "2026-12-09",
+   "followups": [],
+   "id": 299,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "DesireShop",
+   "sources": [
+    {
+     "name": "DesireShop Instagram",
+     "url": "https://www.instagram.com/p/DguAEARhtqK/"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "接獲Shopline通知出貨資訊異常存取，發布資安事件說明與防詐公告，出貨資訊（姓名、聯絡方式、購買品項）可能外洩，不含卡號、金融帳號、會員密碼。",
+   "vendor": "Shopline商線科技"
   },
   {
    "date": "2026-12-10",
@@ -4994,6 +6162,94 @@
    "stock_code": "2208",
    "summary": "偵測到API網站遭受駭客攻擊、未經授權存取，已暫停網站對外連線並檢視系統程式。",
    "vendor": null
+  },
+  {
+   "date": "2026-12-16",
+   "followups": [],
+   "id": 300,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "中信育樂（中信兄弟／中信特攻售票網）",
+   "sources": [
+    {
+     "name": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261218395143"
+    },
+    {
+     "name": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1956962"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "售票網遭外部駭客入侵，初步調查部分會員個資及訂單資料外洩，不含信用卡等付款資訊。",
+   "vendor": "宏碁資訊"
+  },
+  {
+   "date": "2026-12-16",
+   "followups": [],
+   "id": 301,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "富邦悍將",
+   "sources": [
+    {
+     "name": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261218395143"
+    },
+    {
+     "name": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1956962"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "官方售票網資安事件通知，部分會員資料疑遭未經授權存取。",
+   "vendor": "宏碁資訊"
+  },
+  {
+   "date": "2026-12-16",
+   "followups": [],
+   "id": 302,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "味全龍",
+   "sources": [
+    {
+     "name": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261218395143"
+    },
+    {
+     "name": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1956962"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "售票網公告部分會員個資及訂單資料外洩，已通報主管機關，未涉金融付款資料。",
+   "vendor": "宏碁資訊"
+  },
+  {
+   "date": "2026-12-16",
+   "followups": [],
+   "id": 303,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "台北富邦勇士",
+   "sources": [
+    {
+     "name": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261218395143"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "官方售票網公告部分會員個資及訂單資料外洩，已通報主管機關。",
+   "vendor": "宏碁資訊"
   },
   {
    "date": "2026-12-17",
@@ -6110,5 +7366,5 @@
    "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-31T13:54:32.076515Z"
+ "lastCheckedAt": "2026-12-31T15:01:14.389985Z"
 }
