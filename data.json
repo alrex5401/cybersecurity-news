@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2027-01-01T06:09:34.396678Z",
+ "dataUpdatedAt": "2027-01-01T06:12:46.744593Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -5746,6 +5746,25 @@
    "vendor": null
   },
   {
+   "date": "2026-12-07",
+   "followups": [],
+   "id": 341,
+   "impact_people": null,
+   "industry": "電子／半導體",
+   "is_mops": false,
+   "org": "微星科技（MSI）",
+   "sources": [
+    {
+     "name": "微星官網聲明",
+     "url": "https://tw.msi.com/news/detail/MSI-Statement-Regarding-Member-Data-Security-150392"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "微星科技 12 月 7 日官網聲明：會員服務系統疑似異常存取、可能涉及部分會員資料，已阻斷並調查清查，未列涉及欄位與人數。上市櫃但未發資安重訊、媒體未見報導，僅官網聲明揭露。",
+   "vendor": null
+  },
+  {
    "date": "2026-12-08",
    "followups": [],
    "id": 261,
@@ -5896,6 +5915,82 @@
    "vendor": null
   },
   {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 336,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "電擎科技（SHOP2000 購物平台）",
+   "sources": [
+    {
+     "name": "SHOP2000 官方公告",
+     "url": "https://www.shop2000.com.tw/sample/1207haker.aspx"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "SHOP2000 購物平台 12 月 8 日官方公告：12 月 7 日 LINE Pay 收款程式遭駭，讀取部分商家「次管理員密碼」，駭客登入下載訂單 CSV；不含信用卡／銀行帳戶資料，受影響商家數與訂單筆數未公布。下游品牌逐家收錄（有公開公告者）。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 337,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "永展有限公司（永展水電材料）",
+   "sources": [
+    {
+     "name": "永展有限公司公告",
+     "url": "https://www.shop2000.com.tw/EVERDAY/news/489961"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "經 SHOP2000 平台遭駭，2024-01-01 至 2026-12-07 部分訂單顧客資料遭取得，涉及訂單編號、姓名、Email、電話、商品、金額，人數未公布。",
+   "vendor": "SHOP2000"
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 340,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "科技紫微網",
+   "sources": [
+    {
+     "name": "科技紫微網官網公告",
+     "url": "https://www.click108.com.tw/terms/agree_notice.php"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "科技紫微網 12 月 8 日官網公告：12 月 7 日發現系統遭異常存取，涉及 2024–2026 年部分會員訂單資料（姓名、Email、電話、地址、購買服務與金額），人數未公布，已修補漏洞、範圍調查中。僅官網公告揭露，媒體未見報導。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-08",
+   "followups": [],
+   "id": 343,
+   "impact_people": null,
+   "industry": "交通／觀光餐旅",
+   "is_mops": false,
+   "org": "愛票網 iTicket",
+   "sources": [
+    {
+     "name": "愛票網官方公告",
+     "url": "https://www.facebook.com/iticket2010/posts/pfbid02eMJMtqJZfaXMaKW6mdmv6yAH91LjasEXgkAfsNrCmkat1Q2CXi8tRt8L8AsLFsBl"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "愛票網 12 月 8 日官方公告：不明第三方利用過去購買資訊寄送冒名釣魚郵件，調查中、未確認系統遭入侵。",
+   "vendor": null
+  },
+  {
    "date": "2026-12-09",
    "followups": [],
    "id": 197,
@@ -5932,6 +6027,44 @@
    "stock_code": null,
    "summary": "接獲Shopline通知出貨資訊異常存取，發布資安事件說明與防詐公告，出貨資訊（姓名、聯絡方式、購買品項）可能外洩，不含卡號、金融帳號、會員密碼。",
    "vendor": "Shopline商線科技"
+  },
+  {
+   "date": "2026-12-09",
+   "followups": [],
+   "id": 338,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "176a一起來A",
+   "sources": [
+    {
+     "name": "176a一起來A 公告",
+     "url": "https://176a.shop2000.com.tw/news/490050"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "第三方購物系統（SHOP2000）遭境外 IP 繞過權限，部分訂單姓名、電話、收件地址、品項金額可能遭取得；已通報主管機關並報案，人數未公布。",
+   "vendor": "SHOP2000"
+  },
+  {
+   "date": "2026-12-09",
+   "followups": [],
+   "id": 339,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "石碇許家手工麵線",
+   "sources": [
+    {
+     "name": "石碇許家手工麵線公告",
+     "url": "https://sdman.shop2000.com.tw/news/490048"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "SHOP2000 平台遭駭致訂單資料被下載，消費者已接到冒名退款／解除分期詐騙聯繫，人數未公布；平台 12 月 9 日起群發防詐通知。",
+   "vendor": "SHOP2000"
   },
   {
    "date": "2026-12-10",
@@ -6030,6 +6163,25 @@
    "status": "confirmed",
    "stock_code": null,
    "summary": "對外服務應用系統遭外部駭客攻擊，專題研究計畫管理系統受影響，恢復時少數使用者曾看到他人資料，已修正移送司法。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-11",
+   "followups": [],
+   "id": 342,
+   "impact_people": null,
+   "industry": "零售／電商",
+   "is_mops": false,
+   "org": "台灣主婦聯盟生活消費合作社",
+   "sources": [
+    {
+     "name": "主婦聯盟合作社官網公告",
+     "url": "https://www.hucc-coop.tw/lists/announcement/596"
+    }
+   ],
+   "status": "investigating",
+   "stock_code": null,
+   "summary": "主婦聯盟合作社 12 月 11 日官網公告：社員收到冒名詐騙郵件，緊急關閉系統檢查後恢復，公告稱未發現新攻擊、未確認個資外洩，持續調查。",
    "vendor": null
   },
   {
@@ -6161,6 +6313,25 @@
    "status": "investigating",
    "stock_code": "2208",
    "summary": "偵測到API網站遭受駭客攻擊、未經授權存取，已暫停網站對外連線並檢視系統程式。",
+   "vendor": null
+  },
+  {
+   "date": "2026-12-15",
+   "followups": [],
+   "id": 334,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "口袋證券",
+   "sources": [
+    {
+     "name": "口袋證券官網公告",
+     "url": "https://www.pocket.tw/main/announcement/20261215"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "口袋證券官網「重要資安與個資保護通知」：12 月 15 日偵測部分系統遭未經授權非法存取，確認部分客戶個資受影響，涉及姓名、身分證字號、通訊地址、聯絡電話，人數未公布；已阻斷修補、委託外部鑑識、報案並通報金管會與證交所。僅官網公告揭露，媒體未見報導。",
    "vendor": null
   },
   {
@@ -7327,6 +7498,25 @@
    "vendor": null
   },
   {
+   "date": "2026-12-30",
+   "followups": [],
+   "id": 335,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "統一綜合證券",
+   "sources": [
+    {
+     "name": "統一證券官網公告",
+     "url": "https://www.pscnet.com.tw/pscnetStock/menuContent.do?main_id=38293b49ce0000006514cf96f15aec4b&sub_id=38293b94a4000000a93f8e1df9dc6062&id=6e34d66f250000017c50&function_id=02_function_30"
+    }
+   ],
+   "status": "no_leak",
+   "stock_code": null,
+   "summary": "統一綜合證券官網公告：12 月 30 日晚間即時阻擋異常境外 IP 連線嘗試，清查確認未發生個資外洩或入侵成功。僅官網公告揭露，媒體未見報導。",
+   "vendor": null
+  },
+  {
    "date": "2026-12-31",
    "followups": [],
    "id": 258,
@@ -7404,5 +7594,5 @@
    "vendor": null
   }
  ],
- "lastCheckedAt": "2027-01-01T06:09:34.396678Z"
+ "lastCheckedAt": "2027-01-01T06:12:46.744593Z"
 }
