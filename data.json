@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2027-01-01T06:12:46.744593Z",
+ "dataUpdatedAt": "2027-01-01T14:51:20.615586Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -7592,7 +7592,30 @@
    "stock_code": "7547",
    "summary": "碩網12月31日查覺部分內部系統有遭未經授權存取情形，實際發生期間及影響範圍尚待進一步清查。公司已啟動應變機制，採取部分系統隔離、網路阻斷及相關防護措施並保存紀錄，後續將持續清查、依規定辦理主管機關通報事宜，並視清查結果依法通知相關對象；初步評估對財務及業務未發現重大影響，相關影響仍持續評估中。",
    "vendor": null
+  },
+  {
+   "date": "2026-12-31",
+   "followups": [],
+   "id": 344,
+   "impact_people": null,
+   "industry": "資訊／電信",
+   "is_mops": false,
+   "org": "Plaud（台灣用戶）",
+   "sources": [
+    {
+     "name": "自由時報",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5689955"
+    },
+    {
+     "name": "鏈新聞 ABMedia",
+     "url": "https://abmedia.io/plaud-cloud-breach-recordings-transcripts"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "AI 錄音裝置業者 Plaud 於 2026-12-31 確認其 AWS 雲端儲存空間部分遭未經授權存取，部分客戶的錄音、逐字稿及 AI 摘要曾被存取，已有台灣用戶收到官方通知；受影響人數未公布，尚無資料遭濫用證據。",
+   "vendor": null
   }
  ],
- "lastCheckedAt": "2027-01-01T06:12:46.744593Z"
+ "lastCheckedAt": "2027-01-01T14:51:20.615586Z"
 }
