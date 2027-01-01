@@ -16,7 +16,7 @@ h1{font-size:clamp(24px,6vw,34px);margin:8px 0;overflow-wrap:anywhere}.sub{color
 @media(min-width:768px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:28px 24px 60px}}
 .chartwrap{overflow-x:auto;width:100%}.chart{display:flex;align-items:flex-end;gap:6px;height:180px;margin:12px 0 4px;width:100%}
 .bar{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
-.seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:12px;width:100%}.months span{flex:1 1 0;min-width:0;text-align:center;overflow-wrap:anywhere;line-height:1.15}
+.seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:11px;width:100%}.months span{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;line-height:1.15}
 .legend{color:#cfe0d6;font-size:13px;margin:8px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px}
 .bar.ysep{border-left:2px dashed #7fd6a8;padding-left:5px}.months span.ysep{border-left:2px dashed #7fd6a8;padding-left:5px;color:#7fd6a8;font-weight:700}
 .insight .yrrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
@@ -98,7 +98,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  const byM=ymList.map(()=>({}));
  ALL.forEach(x=>{const o=byM[ymIdx[x.date.slice(0,7)]];o[x.status]=(o[x.status]||0)+1});
  const maxN=Math.max(...byM.map(o=>Object.values(o).reduce((a,b)=>a+b,0)),1);
- const chartW=Math.max(ymList.length*30,320);
+ const chartW=Math.max(ymList.length*38,320);
  $("chart").style.minWidth=chartW+"px";$("months").style.minWidth=chartW+"px";
  const isJan=k=>k.slice(5,7)==="01";
  $("chart").innerHTML=byM.map((o,i)=>`<button class="bar${isJan(ymList[i])&&i>0?" ysep":""}" title="${ymList[i]}" onclick="jump('${ymList[i]}')">${Object.keys(ST).map(s=>o[s]?`<div class="seg" style="height:${o[s]/maxN*100}%;background:${ST[s][1]}"></div>`:"").join("")}</button>`).join("");
