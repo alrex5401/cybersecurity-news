@@ -1,0 +1,16 @@
+{
+  // Cloudflare 靠這個檔把網站放上 https://secnews.angelz13.com ；推到 main 就自動上線。
+  // 不要刪除、改名或重寫這個檔，也不要改 name 與 routes：少了它，網站就不會再更新，或網址會失效。
+  // .assetsignore 與 _headers 也是部署設定，同樣不要刪（_headers 讓 news.angelz13.com 讀得到這裡的 data.json）。
+  // 平常更新只需要改 data.json、index.html 這類網站內容。
+  "name": "cybersecurity-news",
+  "compatibility_date": "2026-09-06",
+  // 網址由這裡設定，不在 Cloudflare 後台另外綁
+  "routes": [{ "pattern": "secnews.angelz13.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
