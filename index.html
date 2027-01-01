@@ -18,6 +18,9 @@ h1{font-size:clamp(24px,6vw,34px);margin:8px 0;overflow-wrap:anywhere}.sub{color
 .bar{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
 .seg{width:100%}.months{display:flex;gap:6px;color:#9db8ab;font-size:12px;width:100%}.months span{flex:1 1 0;min-width:0;text-align:center}
 .legend{color:#cfe0d6;font-size:13px;margin:8px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px}
+.bar.ysep{border-left:2px dashed #7fd6a8;padding-left:5px}.months span.ysep{border-left:2px dashed #7fd6a8;padding-left:5px;color:#7fd6a8;font-weight:700}
+.insight .yrrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.card .yr{color:#9db8ab;font-size:13px;margin-top:4px;line-height:1.5}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;width:100%}
 select,input{background:#12241c;color:#e8f0ec;border:1px solid #24473a;border-radius:10px;padding:9px 10px;font-size:15px;max-width:100%;min-width:0}
 .filters select,.filters input[type=search]{flex:1 1 140px}
@@ -53,7 +56,7 @@ footer{color:#9db8ab;line-height:1.7;margin-top:36px;font-size:14px;overflow-wra
 <div class="legend" id="legend"></div>
 <div class="chartwrap"><div class="chart" id="chart"></div><div class="months" id="months"></div></div>
 <p class="sub" id="halves"></p>
-<section class="insight" id="insight"><h2 id="insightTitle">年度洞察：委外連鎖另外拆出來算</h2><div id="insightBody">載入中…</div></section>
+<section class="insight" id="insight"><div class="yrrow"><h2 id="insightTitle">年度洞察：委外連鎖另外拆出來算</h2><label>年份 <select id="insightYear"></select></label></div><div id="insightBody">載入中…</div></section>
 <div class="filters">
 <select id="period"><option value="all">全部期間</option><option value="30">近30天</option><option value="7">近7天</option></select>
 <select id="status"><option value="">全部狀態</option></select>
@@ -80,25 +83,38 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  const mops=ALL.filter(x=>x.is_mops).length;
  const conf=ALL.filter(x=>x.status==="confirmed").length;
  const max=ALL.reduce((m,x)=>(x.impact_people||0)>(m.impact_people||0)?x:m,ALL[0]);
- $("cards").innerHTML=[["收錄事件",ALL.length+" 起"],["發布資安重訊（MOPS）",mops+" 起"],["已確認資料遭讀取／擷取",conf+" 起"],["單一事件最大可能影響",(max.impact_people/10000).toFixed(1)+" 萬人<br><small>"+esc(max.org)+"</small>"]]
-  .map(([l,n])=>`<div class="card"><div class="l">${l}</div><div class="n">${n}</div></div>`).join("");
+ const curYear=+new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric"}).format(new Date());
+ const firstYear=+dates[0].slice(0,4);
+ const yearCounts={};ALL.forEach(x=>{const y=x.date.slice(0,4);yearCounts[y]=(yearCounts[y]||0)+1});
+ const yearLine=Array.from({length:curYear-firstYear+1},(_,i)=>firstYear+i).map(y=>`${y} 年 ${yearCounts[y]||0} 起`).join(" · ");
+ $("cards").innerHTML=[["收錄事件",ALL.length+" 起",yearLine],["發布資安重訊（MOPS）",mops+" 起"],["已確認資料遭讀取／擷取",conf+" 起"],["單一事件最大可能影響",(max.impact_people/10000).toFixed(1)+" 萬人<br><small>"+esc(max.org)+"</small>"]]
+  .map(([l,n,yr])=>`<div class="card"><div class="l">${l}</div><div class="n">${n}</div>${yr?`<div class="yr">${yr}</div>`:""}</div>`).join("");
  $("legend").innerHTML=Object.values(ST).map(([l,c])=>`<span class="dot" style="background:${c}"></span>${l}`).join("");
- const ymList=[];{let[y,m]=dates[0].slice(0,7).split("-").map(Number);const[ey,em]=dates[dates.length-1].slice(0,7).split("-").map(Number);while(y<ey||(y===ey&&m<=em)){ymList.push(y+"-"+String(m).padStart(2,"0"));m++;if(m>12){m=1;y++}}}
+ const ymList=[];{let[y,m]=dates[0].slice(0,7).split("-").map(Number);let[ey,em]=dates[dates.length-1].slice(0,7).split("-").map(Number);
+ const curYm=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit"}).format(new Date()).slice(0,7).split("-").map(Number);
+ if(curYm[0]>ey||(curYm[0]===ey&&curYm[1]>em)){ey=curYm[0];em=curYm[1]}
+ while(y<ey||(y===ey&&m<=em)){ymList.push(y+"-"+String(m).padStart(2,"0"));m++;if(m>12){m=1;y++}}}
  const ymIdx=Object.fromEntries(ymList.map((k,i)=>[k,i]));
  const byM=ymList.map(()=>({}));
  ALL.forEach(x=>{const o=byM[ymIdx[x.date.slice(0,7)]];o[x.status]=(o[x.status]||0)+1});
  const maxN=Math.max(...byM.map(o=>Object.values(o).reduce((a,b)=>a+b,0)),1);
  const chartW=Math.max(ymList.length*30,320);
  $("chart").style.minWidth=chartW+"px";$("months").style.minWidth=chartW+"px";
- $("chart").innerHTML=byM.map((o,i)=>`<button class="bar" title="${ymList[i]}" onclick="jump('${ymList[i]}')">${Object.keys(ST).map(s=>o[s]?`<div class="seg" style="height:${o[s]/maxN*100}%;background:${ST[s][1]}"></div>`:"").join("")}</button>`).join("");
- $("months").innerHTML=ymList.map(k=>`<span>${k.slice(2).replace("-","/")}</span>`).join("");
+ const isJan=k=>k.slice(5,7)==="01";
+ $("chart").innerHTML=byM.map((o,i)=>`<button class="bar${isJan(ymList[i])&&i>0?" ysep":""}" title="${ymList[i]}" onclick="jump('${ymList[i]}')">${Object.keys(ST).map(s=>o[s]?`<div class="seg" style="height:${o[s]/maxN*100}%;background:${ST[s][1]}"></div>`:"").join("")}</button>`).join("");
+ $("months").innerHTML=ymList.map((k,i)=>`<span class="${isJan(k)&&i>0?"ysep":""}">${isJan(k)?k.slice(0,4)+" 年":k.slice(2).replace("-","/")}</span>`).join("");
  const byYear={};ALL.forEach(x=>{const y=x.date.slice(0,4);byYear[y]=(byYear[y]||0)+1});
  $("halves").textContent=Object.entries(byYear).map(([y,n])=>`${y} 年 ${n} 起（月平均 ${(n/ymList.filter(k=>k.startsWith(y)).length).toFixed(1)} 起）`).join(" · ");
- // 年度洞察：全部由 data.json 即時計算，隨同步自動更新；跨年時取最近一個已有 6 個月以上資料的年份
+ // 年度洞察：全部由 data.json 即時計算，隨同步自動更新；可切換年份，預設取最近一個已有 6 個月以上資料的年份
  const years=[...new Set(ALL.map(x=>x.date.slice(0,4)))];
- const insightYear=[...years].reverse().find(y=>new Set(ALL.filter(x=>x.date.startsWith(y)).map(x=>x.date.slice(5,7))).size>=6)||years[years.length-1];
+ const insightYears=Array.from({length:curYear-firstYear+1},(_,i)=>String(firstYear+i));
+ const defaultInsightYear=[...insightYears].reverse().find(y=>new Set(ALL.filter(x=>x.date.startsWith(y)).map(x=>x.date.slice(5,7))).size>=6)||insightYears[insightYears.length-1];
+ $("insightYear").innerHTML=insightYears.map(y=>`<option value="${y}"${y===defaultInsightYear?" selected":""}>${y} 年（${yearCounts[y]||0} 起）</option>`).join("");
+ $("insightYear").addEventListener("input",()=>renderInsight($("insightYear").value));
+ function renderInsight(insightYear){
  const YR=ALL.filter(x=>x.date.startsWith(insightYear));
  $("insightTitle").textContent=`${insightYear} 年度洞察：委外連鎖另外拆出來算`;
+ if(!YR.length){$("insightBody").innerHTML=`<p>${insightYear} 年目前尚無收錄事件，有新事件會自動出現在這裡。</p>`;return}
  const isChain=x=>/cyberbiz|91app/i.test(x.vendor||"");
  const chain=YR.filter(isChain);
  const plat=kw=>YR.filter(x=>(x.vendor||"").toLowerCase().includes(kw));
@@ -124,7 +140,9 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  <div class="months">${totM.map((t,i)=>`<span>${i+1}月<br>${t}</span>`).join("")}</div>
  <p>金融業每月分布：${finM.map((n,i)=>n?`${i+1}月 ${n} 起`:null).filter(Boolean).join("、")}。保險相關含臺灣產物保險、新光人壽電子保單等（以卡片來源為準）。</p>
  <p>提醒：9–12 月佔比偏高，部分來自揭露與補齊節奏（重訊與媒體集中揭露、事後回溯收錄），不全然代表攻擊在下半年同比例增加；日期為首次公開揭露日，實際遭駭常更早。</p>`;
- $("period").innerHTML='<option value="all">全部期間</option>'+years.map(y=>`<option value="${y}">${y} 年</option>`).join("")+'<option value="30">近30天</option><option value="7">近7天</option>';
+ }
+ renderInsight(defaultInsightYear);
+ $("period").innerHTML='<option value="all">全部期間</option>'+insightYears.map(y=>`<option value="${y}">${y} 年（${yearCounts[y]||0}）</option>`).join("")+'<option value="30">近30天</option><option value="7">近7天</option>';
  const sc={};ALL.forEach(x=>sc[x.status]=(sc[x.status]||0)+1);
  $("status").innerHTML='<option value="">全部狀態（'+ALL.length+'）</option>'+Object.keys(ST).map(s=>`<option value="${s}">${ST[s][0]}（${sc[s]||0}）</option>`).join("");
  const ic={};ALL.forEach(x=>ic[x.industry]=(ic[x.industry]||0)+1);
