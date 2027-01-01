@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2026-12-31T15:52:00.903175Z",
+ "dataUpdatedAt": "2027-01-01T06:09:34.396678Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -7308,6 +7308,25 @@
    "vendor": "子公司委外廠商（會員管理系統）"
   },
   {
+   "date": "2026-12-30",
+   "followups": [],
+   "id": 333,
+   "impact_people": null,
+   "industry": "金融",
+   "is_mops": false,
+   "org": "友邦人壽",
+   "sources": [
+    {
+     "name": "友邦人壽官網資安事件聲明稿",
+     "url": "https://www.aia.com.tw/zh-tw/about-aia/media-centre/2026/20261230"
+    }
+   ],
+   "status": "confirmed",
+   "stock_code": null,
+   "summary": "友邦人壽 12 月 30 日於官網發布資安事件聲明稿：近日監測到業務員服務平台發生未經授權存取，經調查確認部分客戶資料遭未經授權取得，涉及姓名、地址、email 與聯繫電話，未涉及信用卡及金融帳戶付款資料；已啟動資安應變、採取安全防護及存取管制，持續調查與系統安全檢測，受影響人數未公布。台灣媒體未見報導，僅官網聲明揭露。",
+   "vendor": null
+  },
+  {
    "date": "2026-12-31",
    "followups": [],
    "id": 258,
@@ -7385,5 +7404,5 @@
    "vendor": null
   }
  ],
- "lastCheckedAt": "2026-12-31T15:52:00.903175Z"
+ "lastCheckedAt": "2027-01-01T06:09:34.396678Z"
 }
