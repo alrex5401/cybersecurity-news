@@ -1,5 +1,5 @@
 {
- "dataUpdatedAt": "2027-01-02T01:17:09.666218Z",
+ "dataUpdatedAt": "2027-01-02T03:52:18.250644Z",
  "incidents": [
   {
    "date": "2026-01-02",
@@ -7620,7 +7620,26 @@
    "stock_code": null,
    "summary": "AI 錄音裝置業者 Plaud 於 2026-12-31 確認其 AWS 雲端儲存空間部分遭未經授權存取，部分客戶的錄音、逐字稿及 AI 摘要曾被存取，已有台灣用戶收到官方通知；受影響人數未公布，尚無資料遭濫用證據。",
    "vendor": null
+  },
+  {
+   "date": "2027-01-02",
+   "followups": [],
+   "id": 345,
+   "impact_people": null,
+   "industry": "交通",
+   "is_mops": false,
+   "org": "順益集團",
+   "sources": [
+    {
+     "name": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/news/detail/2027102W0014"
+    }
+   ],
+   "status": "claimed",
+   "stock_code": null,
+   "summary": "駭客聲稱取得順益集團2,398萬筆車主及客戶資料並公開樣本，旗下順益貿易、裕益汽車、順益汽車、安德順企業、健益汽車、順益車輛、聯晟汽車、順益財產保險代理人及順益租賃等9家企業網站出現維護、無法瀏覽或首頁遭竄改情形；報導時集團未對外回應，資料外洩範圍尚待證實。",
+   "vendor": null
   }
  ],
- "lastCheckedAt": "2027-01-02T01:17:09.666218Z"
+ "lastCheckedAt": "2027-01-02T03:52:18.250644Z"
 }
